@@ -1,0 +1,47 @@
+[attach] device: M2104K10AC
+[attach] candidates: [('抖音', 5102), ('com.ss.android.ugc.aweme:sandboxed_process0', 6319)]
+[PUB] self publish controller start
+[PUB] ShortVideoPublishCallback methods=7
+[PUB]   method Do(int,com.ss.android.ugc.aweme.shortvideo.publish.PublishModel)
+[PUB]   method Kw(float,java.lang.String)
+[PUB]   method LIZ(com.ss.android.ugc.aweme.shortvideo.edit.VideoPublishEditModel,kotlin.jvm.functions.Function1)
+[PUB]   method getTag()
+[PUB]   method jq(int,com.ss.android.ugc.aweme.shortvideo.publish.PublishModel)
+[PUB]   method oc(com.ss.android.ugc.aweme.shortvideo.publish.EndResult,com.ss.android.ugc.aweme.shortvideo.publish.PublishModel)
+[PUB]   method vA(java.lang.String,X.0H6E,com.ss.android.ugc.aweme.shortvideo.publish.PublishModel,java.lang.Object)
+[PUB] EndResult$Success field=LIZ : X.0HCb
+[PUB] EndResult$Success method=toString(0)
+[PUB] PermissionAPI methods=6
+[PUB]   changeAIRecreationPermission(java.lang.String,int) -> com.google.common.util.concurrent.ListenableFuture
+[PUB]   changeDownloadPermission(java.lang.String,int,boolean) -> io.reactivex.Observable
+[PUB]   changeDuetPermission(java.lang.String,int,boolean) -> io.reactivex.Observable
+[PUB]   changeShareToDailyPermission(java.lang.String,int,boolean) -> io.reactivex.Observable
+[PUB]   changeTextCopyPermission(java.lang.String,int) -> io.reactivex.Observable
+[PUB]   changeXGPermission(java.lang.String,int,int,int) -> io.reactivex.Observable
+[PUB] VideoPublishEditModel relevant methods (0): 
+[PUB] Response.Builder.build hooked
+[PUB] controller installed
+[attach] attached 抖音 5102
+[PUB] self publish controller start
+[PUB] ShortVideoPublishCallback methods=7
+[PUB]   method Do(int,com.ss.android.ugc.aweme.shortvideo.publish.PublishModel)
+[PUB]   method Kw(float,java.lang.String)
+[PUB]   method LIZ(com.ss.android.ugc.aweme.shortvideo.edit.VideoPublishEditModel,kotlin.jvm.functions.Function1)
+[PUB]   method getTag()
+[PUB]   method jq(int,com.ss.android.ugc.aweme.shortvideo.publish.PublishModel)
+[PUB]   method oc(com.ss.android.ugc.aweme.shortvideo.publish.EndResult,com.ss.android.ugc.aweme.shortvideo.publish.PublishModel)
+[PUB]   method vA(java.lang.String,X.0H6E,com.ss.android.ugc.aweme.shortvideo.publish.PublishModel,java.lang.Object)
+[PUB] EndResult$Success field=LIZ : X.0HCb
+[PUB] EndResult$Success method=toString(0)
+[PUB] PermissionAPI methods=6
+[PUB]   changeAIRecreationPermission(java.lang.String,int) -> com.google.common.util.concurrent.ListenableFuture
+[PUB]   changeDownloadPermission(java.lang.String,int,boolean) -> io.reactivex.Observable
+[PUB]   changeDuetPermission(java.lang.String,int,boolean) -> io.reactivex.Observable
+[PUB]   changeShareToDailyPermission(java.lang.String,int,boolean) -> io.reactivex.Observable
+[PUB]   changeTextCopyPermission(java.lang.String,int) -> io.reactivex.Observable
+[PUB]   changeXGPermission(java.lang.String,int,int,int) -> io.reactivex.Observable
+[PUB] VideoPublishEditModel relevant methods (0): 
+[PUB] Response.Builder.build hooked
+[PUB] controller installed
+[attach] attached com.ss.android.ugc.aweme:sandboxed_process0 6319
+=== MESSAGES (0) ===

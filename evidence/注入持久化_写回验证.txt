@@ -1,0 +1,31 @@
+[once] device M2104K10AC
+[once] candidates [('抖音', 25268), ('com.ss.android.ugc.aweme:sandboxed_process0', 25840)]
+[抖音] [R] Java.perform ENTER
+[抖音] [H] PHASE1 before @107650486 story.a=0(default) shootMode=15 aigcMode=0(default) autoText=(default)
+[抖音] [H] PHASE1 AFTER-WRITE @107650486 story.a=777(★SENTINEL) shootMode=15 aigcMode=PERSIST_SENTINEL_X(★SENTINEL) autoText=PERSIST_SENTINEL_X(★SENTINEL)
+[抖音] [H] PHASE1 before @105310039 story.a=0(default) shootMode=15 aigcMode=0(default) autoText=(default)
+[抖音] [H] PHASE1 AFTER-WRITE @105310039 story.a=777(★SENTINEL) shootMode=15 aigcMode=PERSIST_SENTINEL_X(★SENTINEL) autoText=PERSIST_SENTINEL_X(★SENTINEL)
+[抖音] [H] PHASE1 choose complete saved=2
+[抖音] [H] SENTINEL-WRITE PROBE INSTALLED (no restore, watch persistence)
+[once] attached 抖音 25268
+[com.ss.android.ugc.aweme:sandboxed_process0] [R] Java.perform ENTER
+[com.ss.android.ugc.aweme:sandboxed_process0] [H] PHASE1 choose complete saved=0
+[com.ss.android.ugc.aweme:sandboxed_process0] [H] SENTINEL-WRITE PROBE INSTALLED (no restore, watch persistence)
+[once] attached com.ss.android.ugc.aweme:sandboxed_process0 25840
+[抖音] [H] === RECHECK @10s (savedCDs=2) ===
+[抖音] [H] RECHECK#0 @107650486 story.a=777(★SENTINEL) shootMode=15 aigcMode=PERSIST_SENTINEL_X(★SENTINEL) autoText=PERSIST_SENTINEL_X(★SENTINEL)
+[抖音] [H] RECHECK#1 @105310039 story.a=777(★SENTINEL) shootMode=15 aigcMode=PERSIST_SENTINEL_X(★SENTINEL) autoText=PERSIST_SENTINEL_X(★SENTINEL)
+[抖音] [H] FRESH-PM#1 @107650486 story.a=777(★SENTINEL) shootMode=15 aigcMode=PERSIST_SENTINEL_X(★SENTINEL) autoText=PERSIST_SENTINEL_X(★SENTINEL)
+[抖音] [H] FRESH-PM#2 @105310039 story.a=777(★SENTINEL) shootMode=15 aigcMode=PERSIST_SENTINEL_X(★SENTINEL) autoText=PERSIST_SENTINEL_X(★SENTINEL)
+[抖音] [H] recheck PM count=2
+[com.ss.android.ugc.aweme:sandboxed_process0] [H] === RECHECK @10s (savedCDs=0) ===
+[com.ss.android.ugc.aweme:sandboxed_process0] [H] recheck PM count=0
+[抖音] [H] === RECHECK @20s (savedCDs=2) ===
+[抖音] [H] RECHECK#0 @107650486 story.a=777(★SENTINEL) shootMode=15 aigcMode=PERSIST_SENTINEL_X(★SENTINEL) autoText=PERSIST_SENTINEL_X(★SENTINEL)
+[抖音] [H] RECHECK#1 @105310039 story.a=777(★SENTINEL) shootMode=15 aigcMode=PERSIST_SENTINEL_X(★SENTINEL) autoText=PERSIST_SENTINEL_X(★SENTINEL)
+[抖音] [H] FRESH-PM#1 @107650486 story.a=777(★SENTINEL) shootMode=15 aigcMode=PERSIST_SENTINEL_X(★SENTINEL) autoText=PERSIST_SENTINEL_X(★SENTINEL)
+[抖音] [H] FRESH-PM#2 @105310039 story.a=777(★SENTINEL) shootMode=15 aigcMode=PERSIST_SENTINEL_X(★SENTINEL) autoText=PERSIST_SENTINEL_X(★SENTINEL)
+[抖音] [H] recheck PM count=2
+[com.ss.android.ugc.aweme:sandboxed_process0] [H] === RECHECK @20s (savedCDs=0) ===
+[com.ss.android.ugc.aweme:sandboxed_process0] [H] recheck PM count=0
+[once] DONE

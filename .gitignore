@@ -1,0 +1,12 @@
+# 大型二进制与反编译产物（不在本仓库范围）
+*.apk.bak
+*.class
+*.dex
+*.so
+jadx*/
+*_jadx/
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc

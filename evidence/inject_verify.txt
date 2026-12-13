@@ -1,0 +1,21 @@
+[attach] device: M2104K10AC
+[attach] candidates: [('抖音', 6534), ('com.ss.android.ugc.aweme:sandboxed_process0', 7125)]
+[INJ] PublishModel.$init hooked overloads=1
+[INJ] self_inject_module installed INJECT=false
+[attach] attached 抖音 6534
+[INJ] PublishModel.$init hooked overloads=1
+[INJ] self_inject_module installed INJECT=false
+[attach] attached com.ss.android.ugc.aweme:sandboxed_process0 7125
+========== PublishModel.$init#0 CD captured (applied=1) ==========
+##### APPLY PM#0 INJECT=false #####
+  [quickStoryModel] before a=0 b=false q=null
+  [shootModel] before cameraShootMode=SHOOT_MODE_QUICK shootMode=15
+  [recordPropModel] before aigcPath=null isAigcMode=0 aiCaptionList=[]
+  [projectStickerData] before autoAddText=
+  [editorData] enterFrom=record_video editorPrePage=infini_publish
+  [originTextModel] before=null
+  [passThroughData] before unModifyPublishParams=null plusIconType=fast_cross_trigger mCreationParamsConfig=null
+  [safeData] before extraUploadText=null imagesExtraUploadText=null
+  [todoData] before b=false d=false f=false
+##### APPLY END #####
+=== MESSAGES (0) ===

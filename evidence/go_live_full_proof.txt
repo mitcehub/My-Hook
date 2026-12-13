@@ -1,0 +1,56 @@
+=== GO HIT create/aweme method=POST url=https://aweme.snssdk.com/aweme/v1/create/aweme/?create_aweme_server_optimize_version=1
+ORIG fields=126 aweme_type=undefined is_share_post=0 shoot_way=direct_shoot share_from=undefined is_story=0 mime=application/x-www-form-urlencoded; charset=UTF-8
+MOD  is_share_post=1 shoot_way=others_share story_source_type=3 share_from=7714580247751970057 aweme_type_UNTOUCHED=undefined
+MOD  len 7207 -> 7247
+REPL body field set
+REPL requestBody was null, body only
+VERIFY len=7247 share1=true others_share=true src3=true aweme_type_absent=true
+ACTION=GO (request passes with injected body)
+=== GO HIT create/aweme method=POST url=https://aweme.snssdk.com/aweme/v1/create/aweme/?create_aweme_server_optimize_version=1&klink_egdi=AAKGm47X5AsG
+ORIG fields=127 aweme_type=undefined is_share_post=1 shoot_way=others_share share_from=7714580247751970057 is_story=undefined mime=application/x-www-form-urlencoded; charset=UTF-8
+MOD  is_share_post=1 shoot_way=others_share story_source_type=3 share_from=7714580247751970057 aweme_type_UNTOUCHED=undefined
+MOD  len 7247 -> 7247
+REPL body field set
+REPL requestBody was null, body only
+VERIFY len=7247 share1=true others_share=true src3=true aweme_type_absent=true
+ACTION=GO (request passes with injected body)
+=== GO HIT create/aweme method=POST url=https://aweme.snssdk.com/aweme/v1/create/aweme/?create_aweme_server_optimize_version=1&klink_egdi=AAKGm47X5AsG
+ORIG fields=127 aweme_type=undefined is_share_post=1 shoot_way=others_share share_from=7714580247751970057 is_story=undefined mime=application/x-www-form-urlencoded; charset=UTF-8
+MOD  is_share_post=1 shoot_way=others_share story_source_type=3 share_from=7714580247751970057 aweme_type_UNTOUCHED=undefined
+MOD  len 7247 -> 7247
+REPL body field set
+REPL requestBody was null, body only
+VERIFY len=7247 share1=true others_share=true src3=true aweme_type_absent=true
+ACTION=GO (request passes with injected body)
+=== GO HIT create/aweme method=POST url=https://aweme.snssdk.com/aweme/v1/create/aweme/?create_aweme_server_optimize_version=1&klink_egdi=AAKGm47X5AsG
+ORIG fields=127 aweme_type=undefined is_share_post=1 shoot_way=others_share share_from=7714580247751970057 is_story=undefined mime=application/x-www-form-urlencoded; charset=UTF-8
+MOD  is_share_post=1 shoot_way=others_share story_source_type=3 share_from=7714580247751970057 aweme_type_UNTOUCHED=undefined
+MOD  len 7247 -> 7247
+REPL body field set
+REPL requestBody was null, body only
+VERIFY len=7247 share1=true others_share=true src3=true aweme_type_absent=true
+ACTION=GO (request passes with injected body)
+=== GO HIT create/aweme method=POST url=https://aweme.snssdk.com/aweme/v1/create/aweme/?create_aweme_server_optimize_version=1&klink_egdi=AAKGm47X5AsG
+ORIG fields=127 aweme_type=undefined is_share_post=1 shoot_way=others_share share_from=7714580247751970057 is_story=undefined mime=application/x-www-form-urlencoded; charset=UTF-8
+MOD  is_share_post=1 shoot_way=others_share story_source_type=3 share_from=7714580247751970057 aweme_type_UNTOUCHED=undefined
+MOD  len 7247 -> 7247
+REPL body field set
+REPL requestBody was null, body only
+VERIFY len=7247 share1=true others_share=true src3=true aweme_type_absent=true
+ACTION=GO (request passes with injected body)
+=== GO HIT create/aweme method=POST url=https://aweme.snssdk.com/aweme/v1/create/aweme/?create_aweme_server_optimize_version=1&klink_egdi=AAKGm47X5AsG
+ORIG fields=127 aweme_type=undefined is_share_post=1 shoot_way=others_share share_from=7714580247751970057 is_story=undefined mime=application/x-www-form-urlencoded; charset=UTF-8
+MOD  is_share_post=1 shoot_way=others_share story_source_type=3 share_from=7714580247751970057 aweme_type_UNTOUCHED=undefined
+MOD  len 7247 -> 7247
+REPL body field set
+REPL requestBody was null, body only
+VERIFY len=7247 share1=true others_share=true src3=true aweme_type_absent=true
+ACTION=GO (request passes with injected body)
+=== GO HIT create/aweme method=POST url=https://aweme.snssdk.com/aweme/v1/create/aweme/?create_aweme_server_optimize_version=1&klink_egdi=AAKGm47X5AsG
+ORIG fields=127 aweme_type=undefined is_share_post=1 shoot_way=others_share share_from=7714580247751970057 is_story=undefined mime=application/x-www-form-urlencoded; charset=UTF-8
+MOD  is_share_post=1 shoot_way=others_share story_source_type=3 share_from=7714580247751970057 aweme_type_UNTOUCHED=undefined
+MOD  len 7247 -> 7247
+REPL body field set
+REPL requestBody was null, body only
+VERIFY len=7247 share1=true others_share=true src3=true aweme_type_absent=true
+ACTION=GO (request passes with injected body)

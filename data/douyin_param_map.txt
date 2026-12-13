@@ -1,0 +1,35 @@
+==============================================================================
+抖音 41.5.0 发布参数存在性验证（对照搬运软件篡改字段）
+==============================================================================
+
+字段                     用途                            命中数  所在dex
+------------------------------------------------------------------------------
+story_ttl              ttl-forge 目标字段                  6  c16:1,c32:1,c33:1,c34:1,c41:1,c5:1
+is_story               故事标记                           19  c:1,c13:1,c16:1,c18:2,c21:1,c24:1,c26:1,c29:1,c34:1,c35:1,c4
+aigc                   AIGC 标识                      2366  c:10,c10:44,c11:1,c12:32,c13:16,c14:2,c16:595,c17:5,c18:9,c1
+text_info              编辑态文本信息                        12  c14:1,c2:1,c26:1,c27:1,c28:1,c29:1,c37:2,c45:1,c46:1,c5:1,c7
+is_edit_text           text_info 子字段                   1  c5:1
+is_long_text           text_info 子字段                   3  c10:1,c5:1,c7:1
+caption                text_info 子字段                 134  c11:3,c13:14,c16:5,c18:29,c19:2,c21:1,c22:1,c23:3,c24:1,c25:
+item_title             text_info 子字段                   9  c16:1,c18:1,c20:1,c24:1,c3:1,c40:1,c42:1,c5:1,c8:1
+user_declare_info      用户声明信息                          1  c5:1
+common_info            通用信息(scene)                    54  c13:8,c27:1,c30:3,c31:34,c32:2,c33:3,c48:1,c49:1,c5:1
+charge_info            付费信息                            4  c16:1,c18:1,c4:1,c5:1
+scene                  场景值                          2377  c:44,c10:62,c11:56,c12:24,c13:23,c14:48,c15:48,c16:59,c17:44
+shareInfo              分享信息                           32  c16:2,c18:1,c19:1,c20:1,c27:5,c29:2,c34:1,c36:5,c4:1,c41:1,c
+aweme_id               作品ID                          101  c:1,c10:1,c11:1,c12:1,c13:1,c14:4,c16:1,c17:1,c18:4,c19:1,c2
+aweme_type             作品类型                           45  c:2,c10:1,c11:1,c12:1,c13:1,c14:1,c16:1,c18:2,c19:1,c20:1,c2
+comment_count          评论数                            17  c11:1,c12:1,c13:1,c19:1,c20:1,c22:1,c26:1,c27:1,c30:1,c34:1,
+X-Signature            签名头                             1  c10:1
+edit_unlock            编辑解锁                            0  
+panoBlue               蓝标全景                            0  
+chAllow                Channel 允许                      0  
+serverFlag             服务端标志                           0  
+coreAllowed            核心允许                            0  
+story/aweme/exchange   作品交换接口                          0  
+story_exchange         作品交换(下划线)                       0  
+
+==============================================================================
+存在字段 (17): story_ttl, is_story, aigc, text_info, is_edit_text, is_long_text, caption, item_title, user_declare_info, common_info, charge_info, scene, shareInfo, aweme_id, aweme_type, comment_count, X-Signature
+不存在字段 (7): edit_unlock, panoBlue, chAllow, serverFlag, coreAllowed, story/aweme/exchange, story_exchange
+==============================================================================

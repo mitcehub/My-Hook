@@ -1,0 +1,21 @@
+=== FWD12 HIT method=POST url=https://aweme.snssdk.com/aweme/v1/create/aweme/?create_aweme_server_optimize_version=1
+VERIFY len=9986 aweme_type12=true share1=true others_share=true src3=true stick15=true uiinfo=true misc=true music=true story_absent=true
+ACTION=GO (FWD12 injected, passes)
+=== FWD12 HIT method=POST url=https://aweme.snssdk.com/aweme/v1/create/aweme/?create_aweme_server_optimize_version=1&klink_egdi=AAIgIKxbFNi-
+VERIFY len=9986 aweme_type12=true share1=true others_share=true src3=true stick15=true uiinfo=true misc=true music=true story_absent=true
+ACTION=GO (FWD12 injected, passes)
+=== FWD12 HIT method=POST url=https://aweme.snssdk.com/aweme/v1/create/aweme/?create_aweme_server_optimize_version=1&klink_egdi=AAIgIKxbFNi-
+VERIFY len=9986 aweme_type12=true share1=true others_share=true src3=true stick15=true uiinfo=true misc=true music=true story_absent=true
+ACTION=GO (FWD12 injected, passes)
+=== FWD12 HIT method=POST url=https://aweme.snssdk.com/aweme/v1/create/aweme/?create_aweme_server_optimize_version=1&klink_egdi=AAIgIKxbFNi-
+VERIFY len=9986 aweme_type12=true share1=true others_share=true src3=true stick15=true uiinfo=true misc=true music=true story_absent=true
+ACTION=GO (FWD12 injected, passes)
+=== FWD12 HIT method=POST url=https://aweme.snssdk.com/aweme/v1/create/aweme/?create_aweme_server_optimize_version=1&klink_egdi=AAIgIKxbFNi-
+VERIFY len=9986 aweme_type12=true share1=true others_share=true src3=true stick15=true uiinfo=true misc=true music=true story_absent=true
+ACTION=GO (FWD12 injected, passes)
+=== FWD12 HIT method=POST url=https://aweme.snssdk.com/aweme/v1/create/aweme/?create_aweme_server_optimize_version=1&klink_egdi=AAIgIKxbFNi-
+VERIFY len=9986 aweme_type12=true share1=true others_share=true src3=true stick15=true uiinfo=true misc=true music=true story_absent=true
+ACTION=GO (FWD12 injected, passes)
+=== FWD12 HIT method=POST url=https://aweme.snssdk.com/aweme/v1/create/aweme/?create_aweme_server_optimize_version=1&klink_egdi=AAIgIKxbFNi-
+VERIFY len=9986 aweme_type12=true share1=true others_share=true src3=true stick15=true uiinfo=true misc=true music=true story_absent=true
+ACTION=GO (FWD12 injected, passes)

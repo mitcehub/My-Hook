@@ -1,0 +1,40 @@
+[live] device: M2104K10AC
+[live] candidates: [('抖音', 25268), ('com.ss.android.ugc.aweme:sandboxed_process0', 25840)]
+[抖音] [SENT] Java.perform ENTER pid/runtime ready
+[抖音] [SENT] PublishModel.$init hooked overloads=1
+[抖音] [SENT] X.0HTf hooked
+[抖音] [SENT] sentinel verify INSTALLED (no real publish, restores all values)
+[live] attached 抖音 25268
+[com.ss.android.ugc.aweme:sandboxed_process0] [SENT] Java.perform ENTER pid/runtime ready
+[com.ss.android.ugc.aweme:sandboxed_process0] [SENT] PublishModel.$init hooked overloads=1
+[com.ss.android.ugc.aweme:sandboxed_process0] [SENT] X.0HTf hooked
+[com.ss.android.ugc.aweme:sandboxed_process0] [SENT] sentinel verify INSTALLED (no real publish, restores all values)
+[live] attached com.ss.android.ugc.aweme:sandboxed_process0 25840
+[live] === HOOK INSTALLED, waiting 200s ===
+[抖音] ######## SENTINEL VERIFY PM#$0 apply=1 ########
+[抖音]   [SKIP] quickStoryModel null
+[抖音]   [SKIP] shootModel null
+[抖音]   [SKIP] recordPropModel null
+[抖音]   [SKIP] projectStickerData null
+[抖音]   [SKIP] CreationDataOld.originTextModel field not found
+[抖音] ######## VERIFY PM#$0 apply=1 DONE  PASS=-1 FAIL=0 SKIP=2 ########
+[抖音] ######## SENTINEL VERIFY PM#$0 apply=2 ########
+[抖音]   [PASS] quickStoryModel.a (int)
+[抖音]         orig=0 | sentinel=999 | restored=0
+[抖音]   [PASS] quickStoryModel.b (boolean)
+[抖音]         orig=false | sentinel=true | restored=false
+[抖音]   [PASS] quickStoryModel.q (java.lang.Boolean)
+[抖音]         orig=null | sentinel=true | restored=null
+[抖音]   [PASS] shootModel.shootMode (int)
+[抖音]         orig=2 | sentinel=88 | restored=15
+[抖音]   [PASS] recordPropModel.isAigcSyncPropMode (java.lang.String)
+[抖音]         orig=0 | sentinel=SENTINEL_AIGC | restored=0
+[抖音]   [PASS] recordPropModel.aigcSyncPropPhotoPath (java.lang.String)
+[抖音]         orig=null | sentinel=SENTINEL_PATH | restored=null
+[抖音]   [PASS] projectStickerData.autoAddText (java.lang.String)
+[抖音]         orig= | sentinel=SENTINEL_TEXT | restored=
+[抖音]   [PASS] CreationDataOld.originTextModel (com.ss.android.ugc.aweme.shortvide…(65))
+[抖音]         orig=null | sentinel=null | restored=null
+[抖音]   [PASS] safeData.extraUploadText (java.util.Map)
+[抖音]         orig=null | sentinel=null | restored=null
+[抖音] ######## VERIFY PM#$0 apply=2 DONE  PASS=7 FAIL=0 SKIP=3 ########

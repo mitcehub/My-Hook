@@ -1,0 +1,78 @@
+
+### A 那小子真帅 真12号 aid=7718765038312592553 ###
+  aweme_type                   = 12
+  aweme_id                     = 7718765038312592553
+  shoot_way                    = others_share
+  is_share_post                = false
+  story_source_type            = 3
+  share_from                   = 7647586288341749018
+  share_from_user_id           = __MISSING__
+  create_scale_type            = ["f_h"]
+  origin_type                  = __MISSING__
+  is_story                     = 0
+  is_25_story                  = 0
+  is_new_share                 = __MISSING__
+  share_to_story_type          = __MISSING__
+  is_share_from_share          = __MISSING__
+  follow_material_info         = {"edit_effect_list":["50600267"]}
+  video_labels                 = [{"label_url": {"uri": "330a000ee74bc2abb4ca", "url_list": ["https://p3-pc-sign.douyinpic.com/obj/330a000ee74bc2abb4ca?lk3s=138a59ce&x-expires=1797210000&x-signature=NxMas9fBHhU8DEepjvX60xvx8II%3D&from=327834062", "https://p9-pc-sign.douyinpic.com/obj/330a000ee74bc2abb4ca?lk3s=138a59ce&x-expires=1797210000&x-signature=f3hOCDbetc%2B5ecDkzdr%2FZ7qfgNk%3D&from=327834062"], "width": 720, "height": 720}, "label_type": 2}]
+  music_id                     = __MISSING__
+  misc_info                    = __MISSING__
+  interaction_stickers         = null
+  sticker_text                 = __MISSING__
+  related_review_content       = __MISSING__
+  text_extra                   = []
+  label                        = __MISSING__
+  preinstall_words             = __MISSING__
+  video                        = {"play_addr": {"uri": "v0200fg10000dcf8vofog65qk2q3bmp0", "url_list": ["https://v11-weba.douyinvod.com/1b4bc0e6848c4c3a95d40f192959641b/6b1ec4aa/video/tos/cn/tos-cn-ve-15/okJrQkFp6WEhHt5eBhDAIfP17QWAkCgBXREhf3/?a=6383&ch=10010&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=671&bt=671&cs=0&ds=3&ft=AJkeU_TERR0s~0C3TNy2Nc0iPMgzbLO2gVWU_47~4mJJNv7TGW&mime_type=video_mp4&qs=0&rc=NjlkZzRnOmg0N2U0OWU0N0BpM3A2NXQ5cnI7ZjMzNGkzM0BjYTM2YV42NTAxXzVgMDUzYSNtX25oMmRjc2NhLS1kLS9zcw%3D%3D&btag=c0000e00030000&cquery=...(len=21108)
+  statistics                   = {"recommend_count": 0, "comment_count": 0, "digg_count": 2, "admire_count": 0, "play_count": 0, "share_count": 0, "collect_count": 0}
+  risk_infos                   = {"vote": false, "warn": true, "risk_sink": false, "type": 44, "content": "作者声明：内容由 AI 生成", "warn_level": 0, "icon_url": "https://p26-safelight.byteimg.com/tos-cn-i-t3x0yrcw7c/user_declaration_16_16_true.png~tplv-t3x0yrcw7c-3.png"}
+  author                       = {"uid": "3210187351539159", "user_permissions": null, "nickname": "那小子真帅", "link_item_list": null, "not_seen_item_id_list_v2": null, "avatar_thumb": {"uri": "100x100/aweme-avatar/tos-cn-avt-0015_aad5c98ef8264951d1aa06ab690b0cc4", "url_list": ["https://p3-pc.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_aad5c98ef8264951d1aa06ab690b0cc4.jpeg?from=327834062"], "width": 720, "height": 720}, "profile_component_disabled": null, "contrail_list": null, "follow_status": 1, "avatar_schema_list"...(len=2885)
+
+### B 麦麦田野 注入12号 aid=7718771942447086963 ###
+  aweme_type                   = 12
+  aweme_id                     = 7718771942447086963
+  shoot_way                    = others_share
+  is_share_post                = true
+  story_source_type            = 3
+  share_from                   = 7717278110958304123
+  share_from_user_id           = __MISSING__
+  create_scale_type            = ["f_w"]
+  origin_type                  = __MISSING__
+  is_story                     = 0
+  is_25_story                  = 0
+  is_new_share                 = __MISSING__
+  share_to_story_type          = __MISSING__
+  is_share_from_share          = __MISSING__
+  follow_material_info         = __MISSING__
+  video_labels                 = [{"label_url": {"uri": "330a000ee74bc2abb4ca", "url_list": ["https://p9-pc-sign.douyinpic.com/obj/330a000ee74bc2abb4ca?lk3s=138a59ce&x-expires=1797210000&x-signature=f3hOCDbetc%2B5ecDkzdr%2FZ7qfgNk%3D&from=327834062", "https://p3-pc-sign.douyinpic.com/obj/330a000ee74bc2abb4ca?lk3s=138a59ce&x-expires=1797210000&x-signature=NxMas9fBHhU8DEepjvX60xvx8II%3D&from=327834062"], "width": 720, "height": 720}, "label_type": 2}]
+  music_id                     = __MISSING__
+  misc_info                    = __MISSING__
+  interaction_stickers         = [{"type": 15, "index": 0, "track_info": "[{\"checked_position\":false,\"end_time\":1.06E7,\"global_h\":0.0,\"global_height\":0.0,\"global_w\":0.0,\"global_width\":0.0,\"global_x\":0.0,\"global_y\":0.019145006,\"h\":0.70000005,\"r\":0.0,\"s\":0.7,\"start_time\":0.0,\"w\":0.7,\"x\":0.5,\"y\":0.5191,\"p\":-1}]", "attr": "", "text_interaction": null, "video_share_info": {"aweme_id": "7717278110958304123", "author_id": "3419924702182875", "sec_author_id": "MS4wLjABAAAAfr0AJXyyXt0qLd52MOke2XPiSSS49aJu...(len=917)
+  sticker_text                 = __MISSING__
+  related_review_content       = __MISSING__
+  text_extra                   = []
+  label                        = __MISSING__
+  preinstall_words             = __MISSING__
+  video                        = {"play_addr": {"uri": "v2700fgi0000dcf9c27og65n3mjdhigg", "url_list": ["https://v11-weba.douyinvod.com/7941b6e13ffd02ec9599197864174551/6b1ec2db/video/tos/cn/tos-cn-ve-15c000-ce/oAlprEIuYgDxw2AIQpgABw0eCnFj9HlESR0Ofc/?a=6383&ch=10&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=988&bt=988&cs=0&ds=2&ft=AJkeU_TERR0s~0C3TNy2Nc0iPMgzbLO2gVWU_47~4mJJNv7TGW&mime_type=video_mp4&qs=0&rc=NTszOTM3ZGY2NDozOGk6N0BpamxncHE5cjU8ZjMzbGkzNUBgYzRhYC4yNmMxY19iXi5jYSNkZWcwMmQ0YGNhLS1kLTRzcw%3D%3D&btag=c0000e00028000&cqu...(len=13849)
+  statistics                   = {"recommend_count": 0, "comment_count": 0, "digg_count": 0, "admire_count": 0, "play_count": 1, "share_count": 0, "collect_count": 0}
+  risk_infos                   = {"vote": false, "warn": false, "risk_sink": false, "type": 0, "content": ""}
+  author                       = {"uid": "2918561333124963", "user_permissions": null, "nickname": "麦麦田野", "link_item_list": null, "white_cover_url": null, "avatar_thumb": {"uri": "100x100/aweme-avatar/tos-cn-avt-0015_3eb5624ce59bf4c7328cbf710f57088e", "url_list": ["https://p3-pc.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_3eb5624ce59bf4c7328cbf710f57088e.jpeg?from=327834062"], "width": 720, "height": 720}, "profile_component_disabled": null, "text_extra": null, "follow_status": 0, "familiar_visitor_user": null, "w...(len=2438)
+
+========== 顶层字段集合差异 ==========
+只在A(真12): ['anchor_info', 'category_da', 'enterprise_info', 'feed_component_decision_reasons', 'follow_material_info', 'original_anchor_type', 'vtag_search']
+只在B(注入): ['common_bar_info', 'delete_prompt', 'feed_comment_panel_ai_tab', 'is_share_post_new', 'lynx_card_struct', 'recommend_chapter_info', 'share_post_info', 'share_post_origin_item']
+
+========== 同名字段标量差异（前120项）==========
+  authentication_token               A='MS4wLjAAAAAAAHdzUoDLVSczHsS5q7-TJ9Bcu13jXOwuJuOCTMV2b8GQLaC66691IAOs0pOfpbl0j-ymdJD0ggqIr-c0IkrQL-TSWBLatqgptNSNASRhyszcYYE9HtBT9keG5TN7g1MuKv81rvGfiCE1hp0ERAC08KNyZFIExOG2WUxrM-ddXROoiwS9mo-Aab3BMCL0Xuaw6aI5n4CR_wcTiVpgTnobjHSbAWVxVjJZxlRnt2KaOJLoBOLCgt90HPtm4FfxvbnQK8_7y9qFrAooHueoYLB4rA'  B='MS4wLjAAAAAA2wmOQqtoUaRjjBCJgjL1Rsjd-M2DbGgLdKPYWHxZt9Mv-N9gZvZKVHYF5YHFnW7eYp92WdE7ZUY3_2Psi1kcA4wDEkKgQ7lmliPy8svUtzR-w24NAPVQOUEIO8-U0P-8yCdg1aTjcWvGTsJmZ-RhkfeZhAVmf_emlcHQiHVTu5nKsVgtnSFLjdtL0DOEZACG-_hefhi-LomKYvZAQv8SXT43PlveE31ZXZY_tCuO3my3zU2IdQ5-KTQgRstp8ZNC9oskeonQuGNdRthmHGkw9A'
+  author_user_id                     A=3210187351539159  B=2918561333124963
+  aweme_id                           A='7718765038312592553'  B='7718771942447086963'
+  comment_gid                        A=7718765038312592553  B=7718771942447086963
+  create_time                        A=1797165032  B=1797166640
+  duration                           A=535917  B=72261
+  group_id                           A='7647586288341749018'  B='7717278110958304123'
+  is_share_post                      A=False  B=True
+  is_use_music                       A=False  B=True
+  sec_item_id                        A='MS4wLjAAAAAAGCyOQfk4BUs_5LlOsaCDGFsX1Unq_VpJ0G5AL-0fkZBrNms4d197791l5E-xNd0J'  B='MS4wLjAAAAAAVCSP7e_JltUNZXk7fM4obb9gfHdpn3WKysE1-mIxgcSSa5ln3UFKhpNFgKMwTe9i'
+  share_from                         A='7647586288341749018'  B='7717278110958304123'
+  share_url                          A='https://www.iesdouyin.com/share/video/7718765038312592553/?region=CN&mid=7718765032888732459&u_code=31a8jj4cgh64&did=MS4wLjABAAAAFDP_ziyvBpXRkDa7THlMwXLwQjStzc_ZRkr1MsiOa1aw-ITmAjkfpMvkgI_2MWFV&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=&share_sign=qQeE06g1ixojLLDCP2E9j3c5g2rPc.y8W_s.2InHH8I-&share_version=290100&ts=1797167203&from_aid=6383&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D'  B='https://www.iesdouyin.com/share/video/7718771942447086963/?region=CN&mid=7712425599008197439&u_code=31a8jj4cgh64&did=MS4wLjABAAAAFDP_ziyvBpXRkDa7THlMwXLwQjStzc_ZRkr1MsiOa1aw-ITmAjkfpMvkgI_2MWFV&iid=MS4wLjABAAAANwkJuWIRFOzg5uCpDRpMj4OX-QryoDgn-yYlXQnRwQQ&with_sec_did=1&video_share_track_ver=&titleType=&share_sign=G4rkVmVCd32WaD4B6Mclp9EJflxJvrrTEjyvoYlS0pg-&share_version=290100&ts=1797167204&from_aid=6383&from_ssr=1&share_track_info=%7B%22link_description_type%22%3A%22%22%7D'

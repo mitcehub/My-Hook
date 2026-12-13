@@ -1,0 +1,51 @@
+PublishModel 构造捕获（2026-12-13，禁言账号走草稿箱路径）
+环境：抖音 40.6 / PID 6346 / Frida attach / self_publish_dump_all.js
+触发路径：拍摄短视频 → 下一步 → 编辑页 → 下一步 → 发作品（因禁言自动存草稿箱）
+
+=================== 第 1 次构造 ===================
+PublishModel fields=20:
+  [0]  LIZ          : String  = direct_shoot                 发布来源
+  [1]  LIZIZ        : String  = 6a627f6c-cebf-4b7e-b828-fad0b7a192fc   发布任务 UUID
+  [2]  LIZJ         : int     = 1                             发布状态（开始）
+  [3]  LIZLLL       : boolean = false
+  [4]  LJ           : int     = 1
+  [5]  LJFF         : int     = 0
+  [6]  LJI          : String  = (empty)
+  [7]  LJII         : boolean = false
+  [8]  LJIIIIZZ     : X.0HJx  = com.ss.android.ugc.aweme.shortvideo.infini.CreationDataOld@5c39b7e   ← 核心创作数据
+  [9]  LJIIIZ       : X.0HJx  = null
+  [10] LJIIJ        : AwemeDraft = null
+  [11] LJIIJJI      : Serializable = null
+  [12] LJIIL        : boolean = false
+  [13] LJIILIIL     : List    = null
+  [14] LJIILJJIL    : String  = null
+  [15] LJIILL       : boolean = false
+  [16] LJIILLIIL    : X.1CKv  = LandingInfo(landingTab=homepage_hot_container, publishTab=homepage_follow, showLoadingOnPublishAndLandingTab=false, needShowLoading=true, needChangeTab=true, insertTab=homepage_hot_container)
+  [17] LJIIZILJ     : boolean = false
+  [18] LJIJ         : boolean = false
+  [19] LJIJI        : X.0GwV  = null
+构造入参(11):
+  [0]=direct_shoot
+  [1]=6a627f6c-cebf-4b7e-b828-fad0b7a192fc
+  [2]=1
+  [3]=false
+  [4]=1
+  [5]=0
+  [6]=(empty)
+  [7]=CreationDataOld
+  [8]=null
+  [9]=LandingInfo(...)
+  [10]=7855104   发布会话 ID
+
+=================== 第 2 次构造 ===================
+差异：LIZJ = 0（发布状态变为 0/完成），CreationDataOld@3fb3521（新对象实例）
+其余字段与第 1 次一致。
+
+=================== 结论 ===================
+1. PublishModel 可达且被成功 hook —— 证明禁言账号虽不走发布 API(X.0HTf 未触发)，
+   但仍构造发布数据载体，提交前信息可完整提取。
+2. 真正承载编辑参数的是字段 LJIIIIZZ (X.0HJx = CreationDataOld)，
+   V300 的 story_ttl/aigc/text_info/scene 等篡改目标都在该对象内部。
+3. X.0HTf.LIZ(LinkedHashMap) 在禁言账号下不触发，因为作品走草稿箱、不发网络请求。
+   对正常账号，X.0HTf 才是发布参数入口；禁言账号需改 hook CreationDataOld 层。
+4. 下一步：hook X.0HJx(CreationDataOld) 的字段，dump 出 story/aigc/text 真实值。

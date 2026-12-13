@@ -1,0 +1,277 @@
+============================== A = 那小子真帅 真12（拍同款/跟拍通道？） ==============================
+
+##### A aid=7718765038312592553 #####
+
+--- is_share_post ---
+false
+
+--- follow_material_info ---
+{"edit_effect_list":["50600267"]}
+
+--- create_scale_type ---
+[
+  "f_h"
+]
+
+--- original_anchor_type ---
+3
+
+--- anchor_info ---
+{
+  "type": 3,
+  "id": "",
+  "icon": {
+    "uri": "33026000f376a8c24d040",
+    "url_list": [
+      "https://p3-pc-sign.douyinpic.com/obj/33026000f376a8c24d040?lk3s=138a59ce&x-expires=1798376400&x-signature=f3hPS56n08qnOR5I46a6Q3MekvQ%3D&from=327834062",
+      "https://p9-pc-sign.douyinpic.com/obj/33026000f376a8c24d040?lk3s=138a59ce&x-expires=1798376400&x-signature=EXZFA1iAkm3jDfjhMFeO5ZhXB1s%3D&from=327834062"
+    ],
+    "width": 720,
+    "height": 720,
+    "url_key": "https://p26-sign.douyinpic.com/obj/33026000f376a8c24d040?lk3s=8be864c0&x-expires=1797426000&x-signature=UWyy8d5XqCx04XpMeT9%2FLYRF5b0%3D&from=2347263168"
+  },
+  "title": "",
+  "open_url": "",
+  "web_url": "",
+  "mp_url": "",
+  "title_tag": "购物",
+  "display_info": {
+    "after_play_ms": 0
+  },
+  "content": "{}",
+  "style_info": {
+    "default_icon": "https://p26-sign.douyinpic.com/obj/33026000f376a8c24d040?lk3s=8be864c0&x-expires=1797426000&x-signature=UWyy8d5XqCx04XpMeT9%2FLYRF5b0%3D&from=2347263168",
+    "scene_icon": "{\"feed\":\"https://p26-sign.douyinpic.com/obj/33026000f376a8c24d040?lk3s=8be864c0&x-expires=1797426000&x-signature=UWyy8d5XqCx04XpMeT9%2FLYRF5b0%3D&from=2347263168\"}",
+    "extra": "{}"
+  },
+  "extra": "[{\"promotion_id\":\"3850264849162567891\",\"product_id\":\"3850262484632076584\",\"style_type\":6,\"title\":\"修正艾草元气茯苓九味足贴五指毛桃党参鸡血藤真材实料官方正品\",\"price\":1880,\"sales\":242534,\"elastic_title\":\"视频同款\",\"promotion_source\":4,\"tags\":[\"预计明天上午发货\",\"评价1.1w\"],\"delay_time\":0,\"first_time\":16,\"second_time\":0,\"goods_source\":\"来自小店\",\"meta_param\":\"{\\\"is_star_atlas\\\":false}\",\"comment_area\":\"预计明天上午发货 | 评价1.1w\",\"ies_category\":6,\"card_url\":\"https://aweme.snssdk.com/falcon/douyin_falcon/business/ad_card/\",\"platform\":1,\"elastic_images\":[{\"uri\":\"https://p3-aio.ecombdimg.com/img/ecom-shop-material/jpeg_m_47fc89a010b4c712c9b74bf75bb2f6bc_sx_453615_www800-800~tplv-dy-shrink:750:750.webp\",\"url_list\":[\"https://p3-aio.ecombdimg.com/img/ecom-shop-material/jpeg_m_47fc89a010b4c712c9b74bf75bb2f6bc_sx_453615_www800-800~tplv-dy-shrink:750:750.webp\"]}],\"show_internal_flow\":false,\"category\":{\"FirstCid\":1000003462,\"SecondCid\":1000003466,\"ThirdCid\":1000009185,\"FourthCid\":0,\"FirstCName\":\"个人护理\",\"SecondCName\":\"身体护理\",\"ThirdCName\":\"暖宝宝\",\"FourthCName\":\"\"},\"shop_id\":\"53510937\",\"internal_flow_schema\":\"sslocal://product_inner_feed/?author_id=3210187351539159&meta_params=%7B%22entrance_info%22%3A%22%7B%5C%22ecom_entrance_form%5C%22%3A%5C%22
+
+--- is_use_music ---
+false
+
+--- music_info ---
+__MISSING__
+
+--- interaction_stickers ---
+null
+
+--- share_from ---
+7647586288341749018
+
+--- group_id ---
+7647586288341749018
+
+--- category_da ---
+10
+
+--- vtag_search ---
+{
+  "vtag_enable": true,
+  "vtag_delay_ts": 545917
+}
+
+--- original_images ---
+null
+
+============================== B = 麦麦田野 注入12（转发通道） ==============================
+
+##### B aid=7718771942447086963 #####
+
+--- is_share_post ---
+true
+
+--- is_share_post_new ---
+1
+
+--- share_post_info ---
+{
+  "share_type": "video"
+}
+
+--- share_post_origin_item ---
+{
+  "aweme_id": "7717278110958304123",
+  "desc": "天地辽阔 我何时能像飞鸟般轻盈.",
+  "create_time": 1796818830,
+  "author": {
+    "uid": "3419924702182875",
+    "short_id": "85417362405",
+    "nickname": "空白页",
+    "signature": "喜欢漂亮的风景",
+    "avatar_larger": {
+      "uri": "1080x1080/aweme-avatar/tos-cn-avt-0015_b57848f91e6d9584beb287b9719a6ab6",
+      "url_list": [
+        "https://p3-pc.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_b57848f91e6d9584beb287b9719a6ab6.jpeg?from=327834062"
+      ],
+      "width": 720,
+      "height": 720
+    },
+    "avatar_thumb": {
+      "uri": "100x100/aweme-avatar/tos-cn-avt-0015_b57848f91e6d9584beb287b9719a6ab6",
+      "url_list": [
+        "https://p3-pc.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_b57848f91e6d9584beb287b9719a6ab6.jpeg?from=327834062"
+      ],
+      "width": 720,
+      "height": 720
+    },
+    "avatar_medium": {
+      "uri": "720x720/aweme-avatar/tos-cn-avt-0015_b57848f91e6d9584beb287b9719a6ab6",
+      "url_list": [
+        "https://p3-pc.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_b57848f91e6d9584beb287b9719a6ab6.jpeg?from=327834062"
+      ],
+      "width": 720,
+      "height": 720
+    },
+    "is_verified": true,
+    "follow_status": 0,
+    "is_block": false,
+    "location": "",
+    "hide_location": false,
+    "custom_verify": "",
+    "unique_id": "85417362405",
+    "story_count": 0,
+    "room_id": 0,
+    "authority_status": 0,
+    "verify_info": "",
+    "with_commerce_entry": false,
+    "verification_type": 1,
+    "enterprise_verify_reason": "",
+    "is_ad_fake": false,
+    "followers_detail": null,
+    "region": "CN",
+    "sync_to_toutiao": 0,
+    "commerce_user_level": 0,
+    "platform_sync_info": null,
+    "is_discipline_member": false,
+    "secret": 0,
+    "prevent_download": false,
+    "geofencing": null,
+    "video_icon": {
+      "uri": "",
+      "url_list": [],
+      "width": 720,
+      "height": 720
+    },
+    "is_gov_media_vip": false,
+    "follower_status": 0,
+    "comment_setting": 0,
+    "duet_setting": 0,
+    "download_setting": -1,
+    "cover_url": [
+      {
+        "uri": "c8510002be9a3a61aad2",
+        "url_list": [
+          "https://p3-pc-sign.douyinpic.com/obj/c8510002be9a3a61aad2?lk3s=138a59ce&x-expires=1798376400&x-signature=hU5JbqU3yNGv%2BnKY5a2Y2Zu0kIs%3D&from=327834062",
+          "https://p9-pc-sign.douyinpic.com/obj/c8510002be9a3a61aad2?lk3s=138a59ce&x-expires=1798376400&x-signature=JoLXz89noAwrOxkPZtV%2BYFPKEoU%3D&from=327834062"
+        ],
+        "w
+
+--- interaction_stickers ---
+[
+  {
+    "type": 15,
+    "index": 0,
+    "track_info": "[{\"checked_position\":false,\"end_time\":1.06E7,\"global_h\":0.0,\"global_height\":0.0,\"global_w\":0.0,\"global_width\":0.0,\"global_x\":0.0,\"global_y\":0.019145006,\"h\":0.70000005,\"r\":0.0,\"s\":0.7,\"start_time\":0.0,\"w\":0.7,\"x\":0.5,\"y\":0.5191,\"p\":-1}]",
+    "attr": "",
+    "text_interaction": null,
+    "video_share_info": {
+      "aweme_id": "7717278110958304123",
+      "author_id": "3419924702182875",
+      "sec_author_id": "MS4wLjABAAAAfr0AJXyyXt0qLd52MOke2XPiSSS49aJu5HZdu0BLA4QqPCY5iUU9g5IqxdkLDVSb",
+      "author_name": "@空白页",
+      "comment_user_id": "",
+      "comment_user_sec_id": "",
+      "comment_content": "",
+      "comment_user_nickname": "",
+      "comment_id": "",
+      "image_index": "",
+      "extra": "{\"secAuthorUid\":\"MS4wLjABAAAAfr0AJXyyXt0qLd52MOke2XPiSSS49aJu5HZdu0BLA4QqPCY5iUU9g5IqxdkLDVSb\",\"authorUid\":\"3419924702182875\",\"creativeTime\":\"1796818830\"}"
+    },
+    "image_index": 0,
+    "sticker_config": ""
+  }
+]
+
+--- create_scale_type ---
+[
+  "f_w"
+]
+
+--- is_use_music ---
+true
+
+--- music_info ---
+__MISSING__
+
+--- share_from ---
+7717278110958304123
+
+--- group_id ---
+7717278110958304123
+
+--- common_bar_info ---
+[{"id":"recommend_chapter_gen","view_type":0,"business_type":0,"schema":"","separator_dot":{"show":1},"main_content":{"text":"已为你智能生成章节，去添加"},"head_icon":{"url":"","width":20,"height":20,"show":1,"icon_url":{"uri":"aweme-client-static-resource/recommend_chapter_bar_head.png","url_list":["https://p3-pc-sign.douyinpic.com/obj/aweme-client-static-resource/recommend_chapter_bar_head.png?lk3s=138a59ce\u0026x-expires=1798376400\u0026x-signature=Bi15E43Guv2Oo5oJ0riGEsi09tU%3D\u0026from=327834062","https://p9-pc-sign.douyinpic.com/obj/aweme-client-static-resource/recommend_chapter_bar_head.png?lk3s=138a59ce\u0026x-expires=1798376400\u0026x-signature=O5%2BPUijfJEAl7IqvlVYhpjGqY00%3D\u0026from=327834062"]}},"tail_icon":{"url":"","show":1,"icon_url":{"uri":"tos-cn-i-3a9ajr9h4x/ic_s_s_arrowright_outlined_12.png","url_list":["https://p3-pc-sign.douyinpic.com/tos-cn-i-3a9ajr9h4x/ic_s_s_arrowright_outlined_12.png~noop.png?lk3s=138a59ce\u0026x-expires=1798376400\u0026x-signature=FmY6sXh5FX8YgFQ%2B9szo5X3VpLM%3D\u0026from=327834062","https://p9-pc-sign.douyinpic.com/tos-cn-i-3a9ajr9h4x/ic_s_s_arrowright_outlined_12.png~noop.png?lk3s=138a59ce\u0026x-expires=1798376400\u0026x-signature=bYuYO5UPqjC7v59uy5HSru%2BRTmE%3D\u0026from=327834062","https://p3-pc-sign.douyinpic.com/tos-cn-i-3a9ajr9h4x/ic_s_s_arrowright_outlined_12.png~noop.jpeg?lk3s=138a59ce\u0026x-expires=1798376400\u0026x-signature=CZfTB9LBfY%2BFXqjHZ6pKdkf5QIk%3D\u0026from=327834062"]}},"tracer_info":"{\"main_structure_req_path\":\"/aweme/v1/web/aweme/post/\"}","name":"","desc":"","show_strategy":{"display_identity_status":1},"priority":60550}]
+
+--- recommend_chapter_info ---
+{
+  "recommend_chapter_list": [
+    {
+      "desc": "准备工作",
+      "timestamp": 2000,
+      "detail": "",
+      "points": null
+    },
+    {
+      "desc": "制作面团",
+      "timestamp": 12000,
+      "detail": "将面粉、黄油、糖和鸡蛋混合，揉成面团。",
+      "points": null
+    },
+    {
+      "desc": "制作饼干形状",
+      "timestamp": 33000,
+      "detail": "用饼干模具将面团压成星星和心形。",
+      "points": null
+    },
+    {
+      "desc": "烘烤饼干",
+      "timestamp": 45000,
+      "detail": "将饼干放入烤箱烘烤。",
+      "points": null
+    },
+    {
+      "desc": "等待冷却",
+      "timestamp": 62000,
+      "detail": "等待饼干冷却后品尝。",
+      "points": null
+    }
+  ],
+  "chapter_recommend_type": 1,
+  "chapter_abstract": "制作饼干的过程包括洗手、穿围裙、准备面粉、黄油、糖和鸡蛋，混合并揉成面团，用饼干模具压成形状，放入烤箱烘烤，最后等待饼干冷却后品尝。",
+  "chapter_recommend_source": 2,
+  "push_scene": [
+    1
+  ],
+  "chapter_bar_color": null
+}
+
+
+########## A账号 18条 子通道一致性 ##########
+  aid=7718765038312592553 share=False follow_mat=Y      scale=['f_h']  isticker=N     orig_anchor=3     anchor=Y
+  aid=7718744897918742463 share=False follow_mat=Y      scale=['f_w']  isticker=N     orig_anchor=3     anchor=Y
+  aid=7718727122843666859 share=False follow_mat=Y      scale=['f_h']  isticker=N     orig_anchor=3     anchor=Y
+  aid=7718708377597571049 share=False follow_mat=Y      scale=['f_h']  isticker=N     orig_anchor=3     anchor=Y
+  aid=7718656375735710059 share=False follow_mat=Y      scale=['f_w']  isticker=N     orig_anchor=3     anchor=Y
+  aid=7718631724716912809 share=False follow_mat=Y      scale=['f_h']  isticker=N     orig_anchor=3     anchor=Y
+  aid=7718608445540810667 share=False follow_mat=Y      scale=['f_h']  isticker=N     orig_anchor=3     anchor=Y
+  aid=7718420042186172799 share=False follow_mat=Y      scale=['f_h']  isticker=N     orig_anchor=3     anchor=Y
+  aid=7718399996450925715 share=False follow_mat=Y      scale=['f_h']  isticker=N     orig_anchor=3     anchor=Y
+  aid=7718376938624646355 share=False follow_mat=Y      scale=['f_h']  isticker=N     orig_anchor=3     anchor=Y
+  aid=7718350350038134123 share=False follow_mat=Y      scale=['f_h']  isticker=N     orig_anchor=3     anchor=Y
+  aid=7718335957304968875 share=False follow_mat=Y      scale=['f_h']  isticker=N     orig_anchor=3     anchor=Y
+  aid=7718269065178205860 share=False follow_mat=Y      scale=['f_h']  isticker=N     orig_anchor=3     anchor=Y
+  aid=7718243505927869930 share=False follow_mat=Y      scale=['f_h']  isticker=N     orig_anchor=3     anchor=Y
+  aid=7718075713954053290 share=False follow_mat=Y      scale=['f_h']  isticker=N     orig_anchor=3     anchor=Y
+  aid=7718036634822671083 share=False follow_mat=Y      scale=['f_h']  isticker=N     orig_anchor=3     anchor=Y
+  aid=7718001188827170986 share=False follow_mat=Y      scale=['f_h']  isticker=N     orig_anchor=3     anchor=Y
+  aid=7717976136357520740 share=False follow_mat=Y      scale=['f_h']  isticker=N     orig_anchor=3     anchor=Y

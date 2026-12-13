@@ -1,0 +1,70 @@
+============================================================================
+字段: story_ttl
+    1  Lcom/ss/android/ugc/aweme/editSticker/model/StickerItemModel;
+    1  Lcom/ss/android/ugc/aweme/aigc/business/ui/loading/AigcLoadingSessionSnapshot; <<< 发布链路
+
+============================================================================
+字段: is_story
+  (未在类窗口定位到，可能仅在字符串池独立存在)
+
+============================================================================
+字段: aigc
+   14  Lcom/ss/android/ugc/aweme/services/composer/common/BizDataCompat;
+   13  Lcom/ss/android/ugc/aweme/account/saas/service/KmpAccountService;
+   13  Lcom/ss/android/ugc/aweme/account/service/AccountService;
+   12  Lcom/ss/android/ugc/aweme/services/AsyncAVService;
+   11  Lcom/ss/android/ugc/aweme/port/in/common/IAigcAbilityService; <<< 发布链路
+   11  Lcom/ss/android/ugc/aweme/account/service/IAccountService;
+   10  Lcom/ss/android/ugc/aweme/port/in/common/ICreativeCommonService;
+   10  Lcom/ss/android/ugc/aweme/port/in/IAccountService;
+   10  Lcom/ss/android/ugc/aweme/album/model/MyMediaModel;
+    9  Lcom/ss/android/ugc/aweme/shortvideo/infini/CreationData;
+    9  Lcom/ss/android/ugc/aweme/shortvideo/infini/InfiniPackData;
+    9  Lcom/ss/android/ugc/aweme/aigc_kmp/server/model/AigcResource; <<< 发布链路
+
+============================================================================
+字段: text_info
+    1  Lcom/ss/android/ugc/aweme/tools/infini/imagetemplate/bean/Template;
+    1  Lcom/bytedance/android/livesdkapi/model/SeiAppData;
+
+============================================================================
+字段: user_declare_info
+  (未在类窗口定位到，可能仅在字符串池独立存在)
+
+============================================================================
+字段: common_info
+    1  Lcom/ss/android/ugc/aweme/shortvideo/infini/CreationData;
+    1  Lcom/ss/android/ugc/aweme/shortvideo/editmodel/EditPermissionModel; <<< 发布链路
+    1  Lcom/bytedance/kmp/search/ai/impl/stream/SearchAiParsedBodyCoalescer;
+    1  Lcom/bytedance/kmp/search/ai/api/stream/SearchAiNetworkState;
+
+============================================================================
+字段: charge_info
+    1  Lcom/ss/android/ugc/aweme/shortvideo/infini/CreationData;
+    1  Lcom/ss/android/ugc/aweme/shortvideo/AVMusic;
+    1  Lcom/ss/android/ugc/aweme/aigc/business/aic/query/AicChallengeFetchUseCase$Platform;
+    1  Lcom/ss/android/ugc/aweme/draft/model/AwemeDraft;
+    1  Lcom/ss/android/ugc/aweme/aicreation/AICreationTaskInfo;
+    1  Lcom/ss/android/ugc/aweme/aigc/model/creation/AiEditorResultPackPlan;
+
+============================================================================
+字段: shareInfo
+    2  Lcom/bytedance/live/datacontext/IMutableNonNull;
+    1  Lcom/ss/android/ugc/aweme/commerce/sdk/assistant/viewmodel/ShoppingGuideEvent$ShowPopoverEvent;
+    1  Lcom/bytedance/live/datacontext/IEventMember;
+    1  Lcom/bytedance/live/datacontext/IMutableNullable;
+    1  Lcom/ss/android/ugc/aweme/lvideo/theater/TheaterPageVM;
+    1  Lcom/ss/android/ugc/aweme/lvideo/theater/player/LVTPlayerViewModel;
+    1  Lcom/ss/android/ugc/aweme/shortvideo/scan/record/tab/ScanBottomTabApiComponent;
+    1  Lcom/ss/android/ugc/aweme/shortvideo/scan/result/IScanResultRepo;
+    1  Lcom/ss/android/ugc/aweme/discover/model/UserServiceInfo;
+    1  Lcom/ss/android/ugc/aweme/shortvideo/ShortVideoContext;
+
+============================================================================
+字段: item_title
+  (未在类窗口定位到，可能仅在字符串池独立存在)
+
+============================================================================
+字段: is_edit_text
+  (未在类窗口定位到，可能仅在字符串池独立存在)
+

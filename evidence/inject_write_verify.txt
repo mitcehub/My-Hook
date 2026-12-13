@@ -1,0 +1,59 @@
+[attach] device: M2104K10AC
+[attach] candidates: [('抖音', 6534), ('com.ss.android.ugc.aweme:sandboxed_process0', 7125)]
+[INJ] PublishModel.$init hooked overloads=1
+[INJ] self_inject_module installed INJECT=true
+[attach] attached 抖音 6534
+[INJ] PublishModel.$init hooked overloads=1
+[INJ] self_inject_module installed INJECT=true
+[attach] attached com.ss.android.ugc.aweme:sandboxed_process0 7125
+========== PublishModel.$init#0 CD captured (applied=1) ==========
+##### APPLY PM#0 INJECT=true #####
+  [quickStoryModel] before a=0 b=false q=null
+  [SET] a : int  0 -> 0
+  [SET] b : boolean  false -> false
+  [SET] q : java.lang.Boolean  null -> false
+  [shootModel] before cameraShootMode=SHOOT_MODE_QUICK shootMode=15
+  [SET] cameraShootMode : com.ss.android.ugc.aweme.shootmode.C…(50)  SHOOT_MODE_QUICK -> SHOOT_MODE_QUICK
+  [SET] shootMode : int  15 -> 15
+  [recordPropModel] before aigcPath=null isAigcMode=0 aiCaptionList=[]
+  [SET] aigcSyncPropPhotoPath : java.lang.String  null -> null
+  [SET] isAigcSyncPropMode : java.lang.String  0 -> 0
+  [projectStickerData] before autoAddText=
+  [SET] autoAddText : java.lang.String   -> 
+  [editorData] enterFrom=record_video editorPrePage=publish_retry
+  [originTextModel] before=null
+  [SET] originTextModel : com.ss.android.ugc.aweme.shortvideo.…(65)  null -> null
+  [passThroughData] before unModifyPublishParams=null plusIconType=fast_cross_trigger mCreationParamsConfig=null
+  [SET] unModifyPublishParams : com.ss.ugc.aweme.social.UnModifyPubl…(45)  null -> null
+  [SET] mCreationParamsConfig : X.0Hot  null -> null
+  [safeData] before extraUploadText=null imagesExtraUploadText=null
+  [SET] extraUploadText : java.util.Map  null -> null
+  [SET] imagesExtraUploadText : java.util.Map  null -> null
+  [todoData] before b=false d=false f=false
+##### APPLY END #####
+========== PublishModel.$init#0 CD captured (applied=2) ==========
+##### APPLY PM#0 INJECT=true #####
+  [quickStoryModel] before a=0 b=false q=null
+  [SET] a : int  0 -> 0
+  [SET] b : boolean  false -> false
+  [SET] q : java.lang.Boolean  null -> false
+  [shootModel] before cameraShootMode=SHOOT_MODE_QUICK shootMode=15
+  [SET] cameraShootMode : com.ss.android.ugc.aweme.shootmode.C…(50)  SHOOT_MODE_QUICK -> SHOOT_MODE_QUICK
+  [SET] shootMode : int  15 -> 15
+  [recordPropModel] before aigcPath=null isAigcMode=0 aiCaptionList=[]
+  [SET] aigcSyncPropPhotoPath : java.lang.String  null -> null
+  [SET] isAigcSyncPropMode : java.lang.String  0 -> 0
+  [projectStickerData] before autoAddText=
+  [SET] autoAddText : java.lang.String   -> 
+  [editorData] enterFrom=record_video editorPrePage=camera_record_video
+  [originTextModel] before=null
+  [SET] originTextModel : com.ss.android.ugc.aweme.shortvideo.…(65)  null -> null
+  [passThroughData] before unModifyPublishParams=null plusIconType=fast_cross_trigger mCreationParamsConfig=null
+  [SET] unModifyPublishParams : com.ss.ugc.aweme.social.UnModifyPubl…(45)  null -> null
+  [SET] mCreationParamsConfig : X.0Hot  null -> null
+  [safeData] before extraUploadText=null imagesExtraUploadText=null
+  [SET] extraUploadText : java.util.Map  null -> null
+  [SET] imagesExtraUploadText : java.util.Map  null -> null
+  [todoData] before b=false d=false f=false
+##### APPLY END #####
+=== MESSAGES (0) ===

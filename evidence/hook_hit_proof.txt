@@ -1,0 +1,6 @@
+=== HOOK HIT create/aweme ===
+METHOD=POST URLLEN=86 BODYLEN=6879
+FIELDS=127
+ORIG aweme_type=<MISSING> | is_share_post=0 | shoot_way=direct_shoot | story_source_type=<MISSING> | share_from=<MISSING> | is_story=0 | is_25_story=<MISSING> | pic_cnt=0 | video_cnt=1 | is_image_publish=<MISSING> | interaction_stickers=<MISSING>
+INJECT_PLAN is_share_post=1 shoot_way=others_share story_source_type=3 share_from=7714580247751970057 interaction_stickers[type15] aweme_type_UNTOUCHED(server-settled)
+ACTION=BLOCK (throw RuntimeException, no publish)

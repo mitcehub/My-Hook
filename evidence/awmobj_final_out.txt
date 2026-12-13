@@ -1,0 +1,7 @@
+[live] device: M2104K10AC
+[live] candidates: [('抖音', 2942), ('com.ss.android.ugc.aweme:sandboxed_process0', 4845)]
+[抖音] {'tag': 'AWM_OBJ2_READY'}
+[live] attached 抖音 2942
+[com.ss.android.ugc.aweme:sandboxed_process0] {'tag': 'AWM_OBJ2_READY'}
+[live] attached com.ss.android.ugc.aweme:sandboxed_process0 4845
+[live] === HOOK INSTALLED, waiting 150s ===

@@ -1,0 +1,39 @@
+
+===== A(YUeNfO) 概览: status=0 has_more=1 共18条 =====
+  aid=7718765038312592553 type=12  nick='那小子真帅'      desc=''
+  aid=7718744897918742463 type=12  nick='那小子真帅'      desc=''
+  aid=7718727122843666859 type=12  nick='那小子真帅'      desc=''
+  aid=7718708377597571049 type=12  nick='那小子真帅'      desc=''
+  aid=7718656375735710059 type=12  nick='那小子真帅'      desc=''
+  aid=7718631724716912809 type=12  nick='那小子真帅'      desc=''
+  aid=7718608445540810667 type=12  nick='那小子真帅'      desc=''
+  aid=7718420042186172799 type=12  nick='那小子真帅'      desc=''
+  aid=7718399996450925715 type=12  nick='那小子真帅'      desc=''
+  aid=7718376938624646355 type=12  nick='那小子真帅'      desc=''
+  aid=7718350350038134123 type=12  nick='那小子真帅'      desc=''
+  aid=7718335957304968875 type=12  nick='那小子真帅'      desc=''
+  aid=7718269065178205860 type=12  nick='那小子真帅'      desc=''
+  aid=7718243505927869930 type=12  nick='那小子真帅'      desc=''
+  aid=7718075713954053290 type=12  nick='那小子真帅'      desc=''
+  aid=7718036634822671083 type=12  nick='那小子真帅'      desc=''
+  aid=7718001188827170986 type=12  nick='那小子真帅'      desc=''
+  aid=7717976136357520740 type=12  nick='那小子真帅'      desc=''
+
+===== B(y5VbiEH) 概览: status=0 has_more=0 共2条 =====
+  aid=7718771942447086963 type=12  nick='麦麦田野'       desc=''
+  aid=7718771018887069937 type=12  nick='麦麦田野'       desc=''
+
+========== 账号 B-12号 : 2 条 ==========
+
+--- aid=7718771942447086963 aweme_type=12 ---
+  desc='' create_time=1797166640
+  is_share_post = true
+  shoot_way = "others_share"
+  story_source_type = 3
+  share_from = "7717278110958304123"
+  is_story = 0
+  is_25_story = 0
+  create_scale_type = ["f_w"]
+  video_labels = [{"label_url": {"uri": "330a000ee74bc2abb4ca", "url_list": ["https://p9-pc-sign.douyinpic.com/obj/330a000ee74bc2abb4ca?lk3s=138a59ce&x-expires=1797210000&x-signature=f3hOCDbetc%2B5ecDkzdr%2FZ7qfgNk%3D&from=327834062", "https://p3-pc-sign.douyinpic.com/obj/330a000ee74bc2abb4ca?lk3s=138a59ce&x-expires...(420)
+  interaction_stickers = [{"type": 15, "index": 0, "track_info": "[{\"checked_position\":false,\"end_time\":1.06E7,\"global_h\":0.0,\"global_height\":0.0,\"global_w\":0.0,\"global_width\":0.0,\"global_x\":0.0,\"global_y\":0.019145006,\"h\":0.70000005,\"r\":0.0,\"s\":0.7,\"start_time\":0.0,\"w\":0.7,\"x\":0.5,\"y\":0.5191,\"...(917)
+  author: nick='麦麦田野' uid=2918561333124963 sec_uid=MS4wLjABAAAAy5VbiEHBQ0tf2jrmaP
