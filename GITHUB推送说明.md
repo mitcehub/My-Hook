@@ -15,11 +15,13 @@
 
 ## 本地同步命令
 
+本地分支名为 `master`，远端为 `main`，推送时注意映射：
+
 ```bash
 cd "C:/Users/Ming/Desktop/逆向抖音/抖音逆向研究_整理版"
 git fetch origin
 git pull --rebase origin main
-git push origin main
+git push origin HEAD:main
 ```
 
 ## 说明
