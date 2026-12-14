@@ -1,0 +1,37 @@
+==============================================================================
+可注入参数全量盘点（四方交叉）
+==============================================================================
+官方 body_1579 字段: 132  |  我们脚本注入: 20  |  V3 注入: 24  |  网页对象字段: 180
+
+【A】官方 body 有、但我们和 V3 都未显式操作的字段（97 个）——潜在可注入候选:
+------------------------------------------------------------------------------
+  [AIGC/声明] 1:
+    aigc_metadata
+  [其他] 17:
+    camera, improve_status, is_composer, is_draft, is_from_avatar, is_hard_code, is_infini, is_item_rounded_corner, is_meteor, is_multi_content, is_subtitled, is_task_path_item, live_cnt, need_event_check, new_sdk, upload_info, use_camera_type
+  [媒体/编码] 18:
+    category_da, clip_data, cover_tsp, custom_cover_image_height, custom_cover_image_uri, custom_cover_image_width, fast_import, file_fps, h264_high_profile, is_multi_video_upload, is_trimmed, mixed_type, resolution_for_log_param, video_height, video_id, video_id_reuse_scene, video_share_edit_status, video_width
+  [带货/锚点] 4:
+    activity_extra_json, activity_video_type, anchor_content, countdown_list
+  [文案/文本] 6:
+    create_aweme_text, create_aweme_title, has_text, is_hash_tag, is_text_mode, is_text_reading
+  [权限/可见性] 8:
+    comment_permission_status, danmaku_privilege, download_ignore_visibility, duet_ignore_visibility, item_comment, location_permission, permission_sync_decouple, video_hide_search
+  [贴纸/特效/滤镜] 18:
+    beautify_info, beautify_used, edit_beautify_info, fast_forward, filter_value, is_ai_expand_used, is_diy_prop, is_edit_beautify, is_lynx_card, is_original_filter, lynx_card_type, lynx_params, prettify, remove_background, sticker_extra_info, stickers, text_font_effect_ids, text_fonts
+  [转发/分享核心] 4:
+    is_share_text, share_ignore_visibility, share_to_story_enter_method, shoot_enter_method
+  [追踪/会话] 11:
+    content_source, creation_id, creation_source_from, entry_type, publish_insert_tab, publish_safe_origin_data, publish_safe_user_click_publish_check, publish_tool_tag, publish_trace_id, recommend_mob_json, vs_extra
+  [音乐/音频] 10:
+    image_album_music_info, is_music_looped, is_upload_audio_track, music_begin_time, music_edited_from, music_end_time, music_volume, origin_volume, real_music_volume, real_origin_volume
+
+【B】V3 反编译注入、但我们脚本没覆盖的字段（9 个）:
+  initial_privacy_status, is_private, is_story, mid_video_plan, pic_cnt, shoot_enter_from, story_ttl, tab_name, video_cnt
+
+【C】我们注入、但官方 body_1579 里没有的字段（0 个）:
+  
+
+【D】网页作品对象有、发布 body 没有的字段（166 个，多为服务端回填/不可控）:
+  ai_follow_images, anchor_info, anchors, authentication_token, author, author_mask_tag, author_user_id, aweme_control, aweme_id, aweme_listen_struct, aweme_type_tags, boost_status, can_be_oc_cover, can_cache_to_local, caption, cf_assets_type, challenge_position, chapter_bar_color, chapter_list, collect_stat, collection_corner_mark, comment_gid, comment_list, comment_permission_info, commerce_config_data, common_bar_info, common_left_top_labels, component_control, component_info_v2, cover_labels, create_scale_type, create_time, danmaku_control, delete_prompt, desc, disable_relation_bar, dislike_dimension_list, dislike_dimension_list_v2, distribute_circle, diversion_bar_info, douplus_user_type, duet_aggregate_in_music_tab, duration, effect_inflow_effects, enable_comment_sticker_rec, enable_decorated_emoji, encrypt_interest_point_list, encrypt_key_phrase_list, ent_log_extra, enterprise_info, entertainment_product_info, entertainment_recommend_info, entertainment_video_paid_way, entertainment_video_type, f_s_grouth_property, feed_comment_config, feed_comment_panel_ai_tab, feed_component_decision_reasons, flash_mob_trends, follow_material_info
+  ...

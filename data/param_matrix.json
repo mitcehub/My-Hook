@@ -1,0 +1,1341 @@
+{
+  "matrix": {
+    "activity_extra_json": {
+      "in_official_body": true,
+      "official_value": "{\"e_activity_user\":false}",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "带货/锚点"
+    },
+    "activity_video_type": {
+      "in_official_body": true,
+      "official_value": "-1",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": true,
+      "category": "带货/锚点"
+    },
+    "aigc_metadata": {
+      "in_official_body": true,
+      "official_value": "",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "AIGC/声明"
+    },
+    "anchor": {
+      "in_official_body": true,
+      "official_value": "{\"type\":-1,\"id\":\"\",\"content\":\"\",\"source\":0}",
+      "in_our_script": true,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "带货/锚点"
+    },
+    "anchor_business_type": {
+      "in_official_body": true,
+      "official_value": "-1",
+      "in_our_script": true,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "带货/锚点"
+    },
+    "anchor_content": {
+      "in_official_body": true,
+      "official_value": "",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "带货/锚点"
+    },
+    "aweme_type": {
+      "in_official_body": true,
+      "official_value": "109",
+      "in_our_script": true,
+      "we_drop": false,
+      "in_v3_inject": true,
+      "v3_removes": false,
+      "web_server_returned": true,
+      "category": "作品类型/视角"
+    },
+    "beautify_info": {
+      "in_official_body": true,
+      "official_value": "",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "贴纸/特效/滤镜"
+    },
+    "beautify_used": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "贴纸/特效/滤镜"
+    },
+    "camera": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "其他"
+    },
+    "category_da": {
+      "in_official_body": true,
+      "official_value": "10",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": true,
+      "category": "媒体/编码"
+    },
+    "clip_data": {
+      "in_official_body": true,
+      "official_value": "{\"clips\":[{\"clip_type\":4,\"cover_tsp\":0.0,\"height\":0,\"video_id\":\"v1e00fgi0000dcckemnog65o4rqdrg4g\",\"width\":0}]}",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "媒体/编码"
+    },
+    "comment_permission_status": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "权限/可见性"
+    },
+    "content_source": {
+      "in_official_body": true,
+      "official_value": "upload",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "追踪/会话"
+    },
+    "countdown_list": {
+      "in_official_body": true,
+      "official_value": "[]",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "带货/锚点"
+    },
+    "cover_tsp": {
+      "in_official_body": true,
+      "official_value": "0.0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "媒体/编码"
+    },
+    "create_aweme_text": {
+      "in_official_body": true,
+      "official_value": "",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "文案/文本"
+    },
+    "create_aweme_title": {
+      "in_official_body": true,
+      "official_value": "",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "文案/文本"
+    },
+    "creation_id": {
+      "in_official_body": true,
+      "official_value": "282cb615-1f92-41e4-bc51-c50fd2fe0cd0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "追踪/会话"
+    },
+    "creation_source_from": {
+      "in_official_body": true,
+      "official_value": "shoot_from_third",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "追踪/会话"
+    },
+    "custom_cover_image_height": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "媒体/编码"
+    },
+    "custom_cover_image_uri": {
+      "in_official_body": true,
+      "official_value": "tos-cn-i-0813c001/oglDFCHmlAxAaA0eIAASEfapDXH5rQA6mAn9gF",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "媒体/编码"
+    },
+    "custom_cover_image_width": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "媒体/编码"
+    },
+    "danmaku_privilege": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "权限/可见性"
+    },
+    "dont_share": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": true,
+      "we_drop": false,
+      "in_v3_inject": true,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "权限/可见性"
+    },
+    "download_ignore_visibility": {
+      "in_official_body": true,
+      "official_value": "true",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "权限/可见性"
+    },
+    "download_type": {
+      "in_official_body": true,
+      "official_value": "3",
+      "in_our_script": true,
+      "we_drop": false,
+      "in_v3_inject": true,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "权限/可见性"
+    },
+    "duet_ignore_visibility": {
+      "in_official_body": true,
+      "official_value": "true",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "权限/可见性"
+    },
+    "edit_beautify_info": {
+      "in_official_body": true,
+      "official_value": "{\"beauty\":{\"name\":[],\"value\":[]}}",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "贴纸/特效/滤镜"
+    },
+    "entry_type": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "追踪/会话"
+    },
+    "fast_forward": {
+      "in_official_body": true,
+      "official_value": "{\"stage\":1}",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "贴纸/特效/滤镜"
+    },
+    "fast_import": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "媒体/编码"
+    },
+    "file_fps": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "媒体/编码"
+    },
+    "filter_value": {
+      "in_official_body": true,
+      "official_value": "-1.0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "贴纸/特效/滤镜"
+    },
+    "h264_high_profile": {
+      "in_official_body": true,
+      "official_value": "1",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "媒体/编码"
+    },
+    "has_text": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "文案/文本"
+    },
+    "image_album_music_info": {
+      "in_official_body": true,
+      "official_value": "{\"begin_time\":0,\"end_time\":0,\"volume\":0}",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": true,
+      "category": "音乐/音频"
+    },
+    "improve_status": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "其他"
+    },
+    "initial_privacy_status": {
+      "in_official_body": true,
+      "official_value": "public",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": true,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "权限/可见性"
+    },
+    "interaction_stickers": {
+      "in_official_body": true,
+      "official_value": "[{\"clip_scope\":0,\"index\":0,\"is_follow_entry\":0,\"params\":{},\"post_share_info\":{\"author_name\":\"@空白页\",\"aweme_id\":\"771727811",
+      "in_our_script": true,
+      "we_drop": false,
+      "in_v3_inject": true,
+      "v3_removes": false,
+      "web_server_returned": true,
+      "category": "转发/分享核心"
+    },
+    "is_25_story": {
+      "in_official_body": true,
+      "official_value": "1",
+      "in_our_script": false,
+      "we_drop": true,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": true,
+      "category": "作品类型/视角"
+    },
+    "is_ai_expand_used": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "贴纸/特效/滤镜"
+    },
+    "is_composer": {
+      "in_official_body": true,
+      "official_value": "1",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "其他"
+    },
+    "is_diy_prop": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "贴纸/特效/滤镜"
+    },
+    "is_draft": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "其他"
+    },
+    "is_edit_beautify": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "贴纸/特效/滤镜"
+    },
+    "is_from_avatar": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "其他"
+    },
+    "is_hard_code": {
+      "in_official_body": true,
+      "official_value": "10",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "其他"
+    },
+    "is_hash_tag": {
+      "in_official_body": true,
+      "official_value": "1",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "文案/文本"
+    },
+    "is_infini": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "其他"
+    },
+    "is_item_rounded_corner": {
+      "in_official_body": true,
+      "official_value": "false",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "其他"
+    },
+    "is_lynx_card": {
+      "in_official_body": true,
+      "official_value": "1",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "贴纸/特效/滤镜"
+    },
+    "is_meteor": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "其他"
+    },
+    "is_multi_content": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "其他"
+    },
+    "is_multi_video_upload": {
+      "in_official_body": true,
+      "official_value": "false",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "媒体/编码"
+    },
+    "is_music_looped": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "音乐/音频"
+    },
+    "is_new_share": {
+      "in_official_body": true,
+      "official_value": "2",
+      "in_our_script": false,
+      "we_drop": true,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "作品类型/视角"
+    },
+    "is_original_filter": {
+      "in_official_body": true,
+      "official_value": "1",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "贴纸/特效/滤镜"
+    },
+    "is_private": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": true,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "权限/可见性"
+    },
+    "is_share_from_share": {
+      "in_official_body": true,
+      "official_value": "1",
+      "in_our_script": false,
+      "we_drop": true,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "转发/分享核心"
+    },
+    "is_share_post": {
+      "in_official_body": true,
+      "official_value": "1",
+      "in_our_script": true,
+      "we_drop": false,
+      "in_v3_inject": true,
+      "v3_removes": false,
+      "web_server_returned": true,
+      "category": "转发/分享核心"
+    },
+    "is_share_text": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "转发/分享核心"
+    },
+    "is_story": {
+      "in_official_body": true,
+      "official_value": "1",
+      "in_our_script": false,
+      "we_drop": true,
+      "in_v3_inject": true,
+      "v3_removes": false,
+      "web_server_returned": true,
+      "category": "作品类型/视角"
+    },
+    "is_subtitled": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": true,
+      "category": "其他"
+    },
+    "is_task_path_item": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "其他"
+    },
+    "is_text_mode": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "文案/文本"
+    },
+    "is_text_reading": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "文案/文本"
+    },
+    "is_trimmed": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "媒体/编码"
+    },
+    "is_upload_audio_track": {
+      "in_official_body": true,
+      "official_value": "false",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "音乐/音频"
+    },
+    "item_comment": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "权限/可见性"
+    },
+    "item_duet": {
+      "in_official_body": true,
+      "official_value": "1",
+      "in_our_script": true,
+      "we_drop": false,
+      "in_v3_inject": true,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "权限/可见性"
+    },
+    "item_share": {
+      "in_official_body": true,
+      "official_value": "1",
+      "in_our_script": true,
+      "we_drop": false,
+      "in_v3_inject": true,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "权限/可见性"
+    },
+    "live_cnt": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "其他"
+    },
+    "location_permission": {
+      "in_official_body": true,
+      "official_value": "true",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "权限/可见性"
+    },
+    "lynx_card_type": {
+      "in_official_body": true,
+      "official_value": "1",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "贴纸/特效/滤镜"
+    },
+    "lynx_params": {
+      "in_official_body": true,
+      "official_value": "{\"bg_color\":{\"start\":\"#738999FF\",\"end\":\"#534947FF\"}}",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "贴纸/特效/滤镜"
+    },
+    "mid_video_plan": {
+      "in_official_body": true,
+      "official_value": "{\"is_mid_video_plan\":0,\"mid_video_plan_cover\":\"\",\"mid_video_plan_title\":\"\",\"is_original_release\":0,\"is_exclusive_release",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": true,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "媒体/编码"
+    },
+    "misc_info": {
+      "in_official_body": true,
+      "official_value": "{\"has_native_text_template\":0,\"mv_type\":0,\"video_tag\":0,\"koi_fish\":0,\"vpa_info\":{\"show_opt_out_button\":false,\"show_info_",
+      "in_our_script": true,
+      "we_drop": false,
+      "in_v3_inject": true,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "其他"
+    },
+    "mixed_type": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "媒体/编码"
+    },
+    "music_begin_time": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "音乐/音频"
+    },
+    "music_edited_from": {
+      "in_official_body": true,
+      "official_value": "",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "音乐/音频"
+    },
+    "music_end_time": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "音乐/音频"
+    },
+    "music_id": {
+      "in_official_body": true,
+      "official_value": "7712425599008197439",
+      "in_our_script": true,
+      "we_drop": false,
+      "in_v3_inject": true,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "音乐/音频"
+    },
+    "music_selected_from": {
+      "in_official_body": true,
+      "official_value": "others_share",
+      "in_our_script": true,
+      "we_drop": false,
+      "in_v3_inject": true,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "音乐/音频"
+    },
+    "music_volume": {
+      "in_official_body": true,
+      "official_value": "",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "音乐/音频"
+    },
+    "need_event_check": {
+      "in_official_body": true,
+      "official_value": "1",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "其他"
+    },
+    "new_sdk": {
+      "in_official_body": true,
+      "official_value": "1",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "其他"
+    },
+    "origin_volume": {
+      "in_official_body": true,
+      "official_value": "",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "音乐/音频"
+    },
+    "original": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": true,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": true,
+      "category": "其他"
+    },
+    "original_type": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": true,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "其他"
+    },
+    "permission_sync_decouple": {
+      "in_official_body": true,
+      "official_value": "1",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "权限/可见性"
+    },
+    "pic_cnt": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": true,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "媒体/编码"
+    },
+    "prettify": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "贴纸/特效/滤镜"
+    },
+    "publish_insert_tab": {
+      "in_official_body": true,
+      "official_value": "2",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "追踪/会话"
+    },
+    "publish_safe_origin_data": {
+      "in_official_body": true,
+      "official_value": "{\"publish_task_start_time\":1797152073913}",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "追踪/会话"
+    },
+    "publish_safe_user_click_publish_check": {
+      "in_official_body": true,
+      "official_value": "1",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "追踪/会话"
+    },
+    "publish_tool_tag": {
+      "in_official_body": true,
+      "official_value": "{\"mv_source\":\"default_null\",\"from_group_id\":\"7698312879556087103\",\"music_selected_from\":\"others_share\",\"anchor_filter_ty",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "追踪/会话"
+    },
+    "publish_trace_id": {
+      "in_official_body": true,
+      "official_value": "a33b3457-323b-4f9c-b7c2-82ac5b261fe7",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "追踪/会话"
+    },
+    "real_music_volume": {
+      "in_official_body": true,
+      "official_value": "",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "音乐/音频"
+    },
+    "real_origin_volume": {
+      "in_official_body": true,
+      "official_value": "",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "音乐/音频"
+    },
+    "recommend_mob_json": {
+      "in_official_body": true,
+      "official_value": "{\"last_play_gid\":\"7718385109456942458\",\"lastpage_play_gid\":\"7698312879556087103\",\"prepage_play_gid\":\"creative_prepage_pl",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "追踪/会话"
+    },
+    "related_review_content": {
+      "in_official_body": true,
+      "official_value": "[{\"biz\":1,\"content\":\"小奥特曼大智慧\"},{\"biz\":5,\"content\":\"空白页\"}]",
+      "in_our_script": true,
+      "we_drop": false,
+      "in_v3_inject": true,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "转发/分享核心"
+    },
+    "remove_background": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "贴纸/特效/滤镜"
+    },
+    "resolution_for_log_param": {
+      "in_official_body": true,
+      "official_value": "",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "媒体/编码"
+    },
+    "share_from": {
+      "in_official_body": true,
+      "official_value": "7717278110958304123",
+      "in_our_script": true,
+      "we_drop": false,
+      "in_v3_inject": true,
+      "v3_removes": false,
+      "web_server_returned": true,
+      "category": "转发/分享核心"
+    },
+    "share_ignore_visibility": {
+      "in_official_body": true,
+      "official_value": "true",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "转发/分享核心"
+    },
+    "share_story_ui_info": {
+      "in_official_body": true,
+      "official_value": "{\"ui_name\":\"feedSharePostscriptEnhanced\",\"ui_version\":\"v2.0\"}",
+      "in_our_script": true,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "转发/分享核心"
+    },
+    "share_to_story_enter_method": {
+      "in_official_body": true,
+      "official_value": "click_share_button",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "转发/分享核心"
+    },
+    "share_to_story_type": {
+      "in_official_body": true,
+      "official_value": "video",
+      "in_our_script": false,
+      "we_drop": true,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "转发/分享核心"
+    },
+    "shoot_enter_from": {
+      "in_official_body": true,
+      "official_value": "click_share_button",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": true,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "转发/分享核心"
+    },
+    "shoot_enter_method": {
+      "in_official_body": true,
+      "official_value": "",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "转发/分享核心"
+    },
+    "shoot_way": {
+      "in_official_body": true,
+      "official_value": "others_share",
+      "in_our_script": true,
+      "we_drop": false,
+      "in_v3_inject": true,
+      "v3_removes": false,
+      "web_server_returned": true,
+      "category": "转发/分享核心"
+    },
+    "sticker_extra_info": {
+      "in_official_body": true,
+      "official_value": "[]",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "贴纸/特效/滤镜"
+    },
+    "sticker_text": {
+      "in_official_body": true,
+      "official_value": "[{\"type\":4,\"data\":[\"@空白页\"]}]",
+      "in_our_script": true,
+      "we_drop": false,
+      "in_v3_inject": true,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "转发/分享核心"
+    },
+    "stickers": {
+      "in_official_body": true,
+      "official_value": "",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "贴纸/特效/滤镜"
+    },
+    "story_group_info": {
+      "in_official_body": true,
+      "official_value": "{\"group_id\":\"1946dc91-794c-431a-84b3-5fd0b251db02\",\"total_num\":1,\"index\":0}",
+      "in_our_script": false,
+      "we_drop": true,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "作品类型/视角"
+    },
+    "story_source_type": {
+      "in_official_body": true,
+      "official_value": "3",
+      "in_our_script": true,
+      "we_drop": false,
+      "in_v3_inject": true,
+      "v3_removes": false,
+      "web_server_returned": true,
+      "category": "转发/分享核心"
+    },
+    "story_ttl": {
+      "in_official_body": false,
+      "official_value": "",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": true,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "作品类型/视角"
+    },
+    "tab_name": {
+      "in_official_body": true,
+      "official_value": "",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": true,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "其他"
+    },
+    "text_font_effect_ids": {
+      "in_official_body": true,
+      "official_value": "",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "贴纸/特效/滤镜"
+    },
+    "text_fonts": {
+      "in_official_body": true,
+      "official_value": "",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "贴纸/特效/滤镜"
+    },
+    "upload_info": {
+      "in_official_body": true,
+      "official_value": "[]",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "其他"
+    },
+    "use_camera_type": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "其他"
+    },
+    "user_story_interactive": {
+      "in_official_body": true,
+      "official_value": "4",
+      "in_our_script": false,
+      "we_drop": true,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "作品类型/视角"
+    },
+    "user_story_ttl": {
+      "in_official_body": true,
+      "official_value": "7",
+      "in_our_script": false,
+      "we_drop": true,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "作品类型/视角"
+    },
+    "video_cnt": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": true,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "媒体/编码"
+    },
+    "video_height": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "媒体/编码"
+    },
+    "video_hide_search": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "权限/可见性"
+    },
+    "video_id": {
+      "in_official_body": true,
+      "official_value": "v1e00fgi0000dcckemnog65o4rqdrg4g",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "媒体/编码"
+    },
+    "video_id_reuse_scene": {
+      "in_official_body": true,
+      "official_value": "3",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "媒体/编码"
+    },
+    "video_share_edit_status": {
+      "in_official_body": true,
+      "official_value": "2",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": true,
+      "category": "媒体/编码"
+    },
+    "video_width": {
+      "in_official_body": true,
+      "official_value": "0",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "媒体/编码"
+    },
+    "vs_extra": {
+      "in_official_body": true,
+      "official_value": "",
+      "in_our_script": false,
+      "we_drop": false,
+      "in_v3_inject": false,
+      "v3_removes": false,
+      "web_server_returned": false,
+      "category": "追踪/会话"
+    }
+  },
+  "stats": {
+    "official_body_fields": 132,
+    "our_inject_fields": 20,
+    "our_drop_fields": 8,
+    "v3_inject_fields": 24,
+    "web_object_fields": 180
+  }
+}
