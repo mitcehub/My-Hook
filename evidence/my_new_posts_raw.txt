@@ -1,0 +1,233 @@
+READY pid=14568
+setAwemeType hooked
+=== AWEME aid=7712336883145047478 awemeType=0
+  F aiFollowImages=null
+  F aid=7712336883145047478
+  F awemeType=0
+  F awemeTypeTags=
+  F createScaleType=[f_h]
+  F createTime=1795668361
+  F desc=#每天都是新鲜的开始 #超市里的烟火气 #记录超市每一天的真实生活
+  F duration=7400
+  F followMaterialInfo=null
+  F followShootClipInfo=FollowShootClipInfo{clipVideoAll=7712336830360079145, clipFromPlatform=7712336942964149055, clipFromUser=0, originClipId=7712336725356284712}
+  F followShootProperty=FollowShootProperty{recommendedCameraMode=video}
+  F isSharePost=false
+  F isStory=0
+  F itemAigcFollowShot=1
+  F itemShare=0
+  F music=com.ss.android.ugc.aweme.music.model.Music@fad6cc79
+  F publishPlusAlienation=PublishPlusAlienation{alienationType=0}
+  F shareFrom=null
+  F sharePostOriginItem=null
+  F shootWay=direct_shoot
+  F textExtra=[com.ss.android.ugc.aweme.model.TextExtraStruct@72b55b81, com.ss.android.ugc.aweme.model.TextExtraStruct@f3549b9d, com.ss.android.ugc.aweme.model.TextExtraStruct@d9c19213]
+  F video=Video{playAddr=VideoUrlModel{uri='v0d00fg10000dc3rj0fog65kcj88tfh0'aK='null', urlList.size()4sourceId='7712336883145047478',dashVideoID=null', ratio='720p', mVr=false, duration=7400.0, urlKey=v0d00fg10000dc3rj0fog65kcj88tfh0_h264_720p_3702472, bitRate=[BitRate{bitRate=686578, gearName='adapt_lowest_
+=== AWEME aid=7719028944791914618 awemeType=0
+  F aiFollowImages=null
+  F aid=7719028944791914618
+  F awemeType=0
+  F awemeTypeTags=
+  F createScaleType=[f_h]
+  F createTime=1797226478
+  F desc=
+  F duration=10055
+  F followMaterialInfo={"shoot_effect_list":["251282191"]}
+  F followShootClipInfo=FollowShootClipInfo{clipVideoAll=7719028868463610650, clipFromPlatform=0, clipFromUser=7719028868463610650, originClipId=0}
+  F followShootProperty=FollowShootProperty{recommendedCameraMode=video}
+  F isSharePost=false
+  F isStory=0
+  F itemAigcFollowShot=1
+  F itemShare=0
+  F music=com.ss.android.ugc.aweme.music.model.Music@af6c7941
+  F publishPlusAlienation=PublishPlusAlienation{alienationType=1}
+  F shareFrom=null
+  F sharePostOriginItem=null
+  F shootWay=prop_page
+  F textExtra=[]
+  F video=Video{playAddr=VideoUrlModel{uri='v2700fgi0000dcfnvpvog65u192t9ivg'aK='null', urlList.size()4sourceId='null',dashVideoID=null', ratio='null', mVr=false, duration=0.0, urlKey=v2700fgi0000dcfnvpvog65u192t9ivg_h264_720p_1310935, bitRate=null, createTime=99105423, codecType=0}, playAddrH265=VideoUrlMode
+=== AWEME aid=7714546644234128703 awemeType=0
+  F aiFollowImages=null
+  F aid=7714546644234128703
+  F awemeType=0
+  F awemeTypeTags=
+  F createScaleType=null
+  F createTime=1796182876
+  F desc=再不听话你妈不要你了 不要让孩子用服从来换取爱，稳定的情感回应，是安全依恋的重要基础
+ #亲子教育#育儿经验分享#家庭教育#儿童心理健康
+  F duration=14443
+  F followMaterialInfo=null
+  F followShootClipInfo=FollowShootClipInfo{clipVideoAll=7714546675411159871, clipFromPlatform=0, clipFromUser=7714546675411159871, originClipId=0}
+  F followShootProperty=FollowShootProperty{recommendedCameraMode=video}
+  F isSharePost=false
+  F isStory=0
+  F itemAigcFollowShot=1
+  F itemShare=0
+  F music=com.ss.android.ugc.aweme.music.model.Music@1eb8bd31
+  F publishPlusAlienation=PublishPlusAlienation{alienationType=0}
+  F shareFrom=null
+  F sharePostOriginItem=null
+  F shootWay=
+  F textExtra=null
+  F video=Video{playAddr=VideoUrlModel{uri='v0300fg10000dc7p6cfog65ll69084tg'aK='null', urlList.size()4sourceId='7714546644234128703',dashVideoID=null', ratio='720p', mVr=false, duration=14443.0, urlKey=v0300fg10000dc7p6cfog65ll69084tg_h264_720p_949695, bitRate=[BitRate{bitRate=399113, gearName='720_1_2', qua
+=== AWEME aid=7712404450698399978 awemeType=0
+  F aiFollowImages=null
+  F aid=7712404450698399978
+  F awemeType=0
+  F awemeTypeTags=
+  F createScaleType=[f_h]
+  F createTime=1795684093
+  F desc=#一口沦陷的美味 #甜品治愈一切给生活加点甜 #治愈系美食瞬间
+  F duration=7454
+  F followMaterialInfo=null
+  F followShootClipInfo=FollowShootClipInfo{clipVideoAll=7712404467957779254, clipFromPlatform=7712404473583946538, clipFromUser=0, originClipId=7703239582711647003}
+  F followShootProperty=FollowShootProperty{recommendedCameraMode=video}
+  F isSharePost=false
+  F isStory=0
+  F itemAigcFollowShot=1
+  F itemShare=0
+  F music=com.ss.android.ugc.aweme.music.model.Music@3e332f77
+  F publishPlusAlienation=PublishPlusAlienation{alienationType=0}
+  F shareFrom=null
+  F sharePostOriginItem=null
+  F shootWay=direct_shoot
+  F textExtra=[com.ss.android.ugc.aweme.model.TextExtraStruct@8ce6259f, com.ss.android.ugc.aweme.model.TextExtraStruct@37e16171, com.ss.android.ugc.aweme.model.TextExtraStruct@76647c31]
+  F video=Video{playAddr=VideoUrlModel{uri='v0d00fg10000dc3vdrnog65kuoosp420'aK='null', urlList.size()4sourceId='7712404450698399978',dashVideoID=null', ratio='720p', mVr=false, duration=7454.0, urlKey=v0d00fg10000dc3vdrnog65kuoosp420_h264_720p_3007044, bitRate=[BitRate{bitRate=809174, gearName='adapt_lowest_
+=== AWEME aid=7719028265016904378 awemeType=0
+  F aiFollowImages=null
+  F aid=7719028265016904378
+  F awemeType=0
+  F awemeTypeTags={"is_duet": 1}
+  F createScaleType=[f_h]
+  F createTime=1797226320
+  F desc=和 @沃沃家庭教育 一起 #合拍
+  F duration=12214
+  F followMaterialInfo=null
+  F followShootClipInfo=FollowShootClipInfo{clipVideoAll=7719028222859774783, clipFromPlatform=7719028235916987146, clipFromUser=0, originClipId=7714546675411159871}
+  F followShootProperty=FollowShootProperty{recommendedCameraMode=video}
+  F isSharePost=false
+  F isStory=0
+  F itemAigcFollowShot=1
+  F itemShare=0
+  F music=com.ss.android.ugc.aweme.music.model.Music@1eb8bd31
+  F publishPlusAlienation=PublishPlusAlienation{alienationType=0}
+  F shareFrom=null
+  F sharePostOriginItem=null
+  F shootWay=duet
+  F textExtra=[com.ss.android.ugc.aweme.model.TextExtraStruct@4805f93b, com.ss.android.ugc.aweme.model.TextExtraStruct@b0424]
+  F video=Video{playAddr=VideoUrlModel{uri='v2700fgi0000dcfntp7og65kgk9qu5cg'aK='null', urlList.size()4sourceId='null',dashVideoID=null', ratio='null', mVr=false, duration=0.0, urlKey=v2700fgi0000dcfntp7og65kgk9qu5cg_h264_720p_478762, bitRate=null, createTime=99105426, codecType=0}, playAddrH265=VideoUrlModel
+=== AWEME aid=7718957826538994041 awemeType=12
+  F aiFollowImages=null
+  F aid=7718957826538994041
+  F awemeType=12
+  F awemeTypeTags=
+  F createScaleType=[f_w]
+  F createTime=1797209919
+  F desc=
+  F duration=61812
+  F followMaterialInfo={"edit_effect_list":["101353263"]}
+  F followShootClipInfo=FollowShootClipInfo{clipVideoAll=7717278041202133795, clipFromPlatform=7717278069886946074, clipFromUser=0, originClipId=7712425599008197439}
+  F followShootProperty=FollowShootProperty{recommendedCameraMode=video}
+  F isSharePost=true
+  F isStory=0
+  F itemAigcFollowShot=1
+  F itemShare=1
+  F music=com.ss.android.ugc.aweme.music.model.Music@2f6e3c81
+  F publishPlusAlienation=PublishPlusAlienation{alienationType=1}
+  F shareFrom=7717278110958304123
+  F sharePostOriginItem=Aweme{aid='7717278110958304123'publishPreview ='false', desc='天地辽阔 我何时能像飞鸟般轻盈.', createTime=1796818830, author=com.ss.android.ugc.aweme.profile.model.User@1dde1eb8, music=com.ss.android.ugc.aweme.music.model.Music@fc489dc4, challengeList=null, video=Video{playAddr=VideoUrlModel{uri='v1e00fgi0000dcck
+  F shootWay=others_share
+  F textExtra=[]
+  F video=Video{playAddr=VideoUrlModel{uri='v2700fgi0000dcfjttvog65p2r0k0p9g'aK='null', urlList.size()4sourceId='null',dashVideoID=null', ratio='null', mVr=false, duration=0.0, urlKey=v2700fgi0000dcfjttvog65p2r0k0p9g_h264_480p_846331, bitRate=null, createTime=99105428, codecType=0}, playAddrH265=VideoUrlModel
+=== AWEME aid=7718788819524635621 awemeType=12
+  F aiFollowImages=null
+  F aid=7718788819524635621
+  F awemeType=12
+  F awemeTypeTags=
+  F createScaleType=[f_w]
+  F createTime=1797170570
+  F desc=
+  F duration=68546
+  F followMaterialInfo={"edit_effect_list":["101353263"]}
+  F followShootClipInfo=FollowShootClipInfo{clipVideoAll=7717278041202133795, clipFromPlatform=7717278069886946074, clipFromUser=0, originClipId=7712425599008197439}
+  F followShootProperty=FollowShootProperty{recommendedCameraMode=video}
+  F isSharePost=true
+  F isStory=0
+  F itemAigcFollowShot=1
+  F itemShare=1
+  F music=null
+  F publishPlusAlienation=PublishPlusAlienation{alienationType=1}
+  F shareFrom=7717278110958304123
+  F sharePostOriginItem=Aweme{aid='7717278110958304123'publishPreview ='false', desc='天地辽阔 我何时能像飞鸟般轻盈.', createTime=1796818830, author=com.ss.android.ugc.aweme.profile.model.User@1dde1eb8, music=com.ss.android.ugc.aweme.music.model.Music@fc489dc4, challengeList=null, video=Video{playAddr=VideoUrlModel{uri='v1e00fgi0000dcck
+  F shootWay=others_share
+  F textExtra=[]
+  F video=Video{playAddr=VideoUrlModel{uri='v2700fgi0000dcfab1vog65kdid3hh30'aK='null', urlList.size()4sourceId='null',dashVideoID=null', ratio='null', mVr=false, duration=0.0, urlKey=v2700fgi0000dcfab1vog65kdid3hh30_h264_480p_954802, bitRate=null, createTime=99105430, codecType=0}, playAddrH265=VideoUrlModel
+=== AWEME aid=7718782893065888379 awemeType=12
+  F aiFollowImages=null
+  F aid=7718782893065888379
+  F awemeType=12
+  F awemeTypeTags=
+  F createScaleType=[f_w]
+  F createTime=1797169189
+  F desc=
+  F duration=67547
+  F followMaterialInfo={"edit_effect_list":["101353263"]}
+  F followShootClipInfo=FollowShootClipInfo{clipVideoAll=7717278041202133795, clipFromPlatform=7717278069886946074, clipFromUser=0, originClipId=7712425599008197439}
+  F followShootProperty=FollowShootProperty{recommendedCameraMode=video}
+  F isSharePost=true
+  F isStory=0
+  F itemAigcFollowShot=1
+  F itemShare=1
+  F music=null
+  F publishPlusAlienation=PublishPlusAlienation{alienationType=1}
+  F shareFrom=7717278110958304123
+  F sharePostOriginItem=Aweme{aid='7717278110958304123'publishPreview ='false', desc='天地辽阔 我何时能像飞鸟般轻盈.', createTime=1796818830, author=com.ss.android.ugc.aweme.profile.model.User@1dde1eb8, music=com.ss.android.ugc.aweme.music.model.Music@fc489dc4, challengeList=null, video=Video{playAddr=VideoUrlModel{uri='v1e00fgi0000dcck
+  F shootWay=others_share
+  F textExtra=[]
+  F video=Video{playAddr=VideoUrlModel{uri='v2700fgi0000dcf9vsvog65krs044t40'aK='null', urlList.size()4sourceId='null',dashVideoID=null', ratio='null', mVr=false, duration=0.0, urlKey=v2700fgi0000dcf9vsvog65krs044t40_h264_480p_981563, bitRate=null, createTime=99105435, codecType=0}, playAddrH265=VideoUrlModel
+=== AWEME aid=7718771942447086963 awemeType=12
+  F aiFollowImages=null
+  F aid=7718771942447086963
+  F awemeType=12
+  F awemeTypeTags=
+  F createScaleType=[f_w]
+  F createTime=1797166640
+  F desc=
+  F duration=72261
+  F followMaterialInfo=null
+  F followShootClipInfo=FollowShootClipInfo{clipVideoAll=7717278041202133795, clipFromPlatform=7717278069886946074, clipFromUser=0, originClipId=7712425599008197439}
+  F followShootProperty=FollowShootProperty{recommendedCameraMode=video}
+  F isSharePost=true
+  F isStory=0
+  F itemAigcFollowShot=1
+  F itemShare=1
+  F music=com.ss.android.ugc.aweme.music.model.Music@fc489dc4
+  F publishPlusAlienation=PublishPlusAlienation{alienationType=0}
+  F shareFrom=7717278110958304123
+  F sharePostOriginItem=Aweme{aid='7717278110958304123'publishPreview ='false', desc='天地辽阔 我何时能像飞鸟般轻盈.', createTime=1796818830, author=com.ss.android.ugc.aweme.profile.model.User@1dde1eb8, music=com.ss.android.ugc.aweme.music.model.Music@fc489dc4, challengeList=null, video=Video{playAddr=VideoUrlModel{uri='v1e00fgi0000dcck
+  F shootWay=others_share
+  F textExtra=[]
+  F video=Video{playAddr=VideoUrlModel{uri='v2700fgi0000dcf9c27og65n3mjdhigg'aK='null', urlList.size()4sourceId='null',dashVideoID=null', ratio='null', mVr=false, duration=0.0, urlKey=v2700fgi0000dcf9c27og65n3mjdhigg_h264_480p_1012696, bitRate=null, createTime=99105438, codecType=0}, playAddrH265=VideoUrlMode
+=== AWEME aid=7527252455017532715 awemeType=0
+  F aiFollowImages=null
+  F aid=7527252455017532715
+  F awemeType=0
+  F awemeTypeTags=
+  F createScaleType=null
+  F createTime=1752582300
+  F desc=#李羲承 #乡村故事#情感共鸣
+  F duration=284134
+  F followMaterialInfo=null
+  F followShootClipInfo=FollowShootClipInfo{clipVideoAll=7527252506142182183, clipFromPlatform=0, clipFromUser=7527252506142182183, originClipId=0}
+  F followShootProperty=FollowShootProperty{recommendedCameraMode=video}
+  F isSharePost=false
+  F isStory=0
+  F itemAigcFollowShot=1
+  F itemShare=0
+  F music=com.ss.android.ugc.aweme.music.model.Music@2f6e3c81
+  F publishPlusAlienation=PublishPlusAlienation{alienationType=0}
+  F shareFrom=null
+  F sharePostOriginItem=null
+  F shootWay=
+  F textExtra=[]
+  F video=Video{playAddr=VideoUrlModel{uri='v0200fg10000d1r2imnog65ntb94juj0'aK='null', urlList.size()4sourceId='null',dashVideoID=null', ratio='null', mVr=false, duration=0.0, urlKey=v0200fg10000d1r2imnog65ntb94juj0_h264_720p_1178756, bitRate=null, createTime=99105440, codecType=0}, playAddrH265=VideoUrlMode

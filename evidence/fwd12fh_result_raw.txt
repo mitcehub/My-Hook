@@ -1,0 +1,25 @@
+READY pid=27465
+setAwemeType hooked
+=== AWEME aid=7719033476742203385 awemeType=12
+  F aiFollowImages=null
+  F aid=7719033476742203385
+  F awemeType=12
+  F awemeTypeTags=
+  F createScaleType=[f_h]
+  F createTime=1797227533
+  F desc=
+  F duration=64459
+  F followMaterialInfo={"edit_effect_list":["101353263"]}
+  F followShootClipInfo=null
+  F followShootProperty=null
+  F isSharePost=true
+  F isStory=0
+  F itemAigcFollowShot=1
+  F itemShare=1
+  F music=com.ss.android.ugc.aweme.music.model.Music@2f6e3c81
+  F publishPlusAlienation=PublishPlusAlienation{alienationType=1}
+  F shareFrom=7717278110958304123
+  F sharePostOriginItem=Aweme{aid='7717278110958304123'publishPreview ='false', desc='天地辽阔 我何时能像飞鸟般轻盈.', createTime=1796818830, author=com.ss.android.ugc.aweme.profile.model.User@14bda7a9, music=com.ss.android.ugc.aweme.music.model.Music@fc489dc4, challengeList=null, video=Video{playAddr=VideoUrlModel{uri='v1e00fgi0000dcck
+  F shootWay=others_share
+  F textExtra=[]
+  F video=Video{playAddr=VideoUrlModel{uri='v2700fgi0000dcfo6vfog65u15urk7u0'aK='null', urlList.size()4sourceId='7719033476742203385',dashVideoID=null', ratio='480p', mVr=false, duration=64458.0, urlKey=v2700fgi0000dcfo6vfog65u15urk7u0_h264_480p_958516, bitRate=[BitRate{bitRate=958516, gearName='original_480_
