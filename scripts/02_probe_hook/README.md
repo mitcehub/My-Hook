@@ -1,9 +1,15 @@
 # 探针与 Hook 脚本
-只读观察类脚本，用于侦察抖音内部结构，不改写发布数据。
 
-- `probe_aweme_object2.js`：hook Aweme.get/setAwemeType，验证服务端结算（关键验证工具）。
-- `probe_and_block.js`：命中发布请求即阻断，验证 hook 入口。
-- `hook_aweme_list.js` / `hook_my_posts.js`：抓取作品列表。
-- `hook_body_retrofit.js` / `hook_publish_body*.js`：捕获发布 body 原文。
-- `hook_net_*.js`：网络层请求侦察（all/full/lite/plain 多粒度）。
-- `recon_* / diag_* / dump_* / enum_* / find_*`：类/字段/枚举侦察与内存导出。
+只读观察类脚本，用于侦察抖音内部结构，不改写发布数据。按用途分组：
+
+| 分组 | 用途 | 代表脚本 |
+|---|---|---|
+| `01_对象与验证/` | Aweme 对象字段、类型验证、tojson | `probe_aweme_object2.js`（★ 验证服务端结算 awemeType） |
+| `02_网络与请求/` | hook_net*、Retrofit、cronet、端点诊断 | `hook_net_*.js`、`diag_*.js` |
+| `03_发布Body/` | 发布 body 捕获、formbody、patch | `dump_publish_body.js`、`hook_publish_body*.js` |
+| `04_反调试与完整性/` | 反调试绕过、完整性校验、VMP | `bypass_antidetect.js`、`hook_integrity.js` |
+| `05_字段侦察/` | enum/find/field_conduction/rparam | `hook_rparam_*.js`、`publish_params_recon.js` |
+| `06_作品列表/` | 我的作品、aweme_full、draft | `hook_my_posts.js`、`dump_my_works.js` |
+| `07_其他/` | 其余侦察脚本 | `probe_and_block.js`、`recon_*.js` |
+
+`probe_and_block.js` 在 07_其他：命中发布请求即阻断，用于验证 hook 入口（零发布风险）。
