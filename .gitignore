@@ -5,6 +5,10 @@
 *.so
 jadx*/
 *_jadx/
+# 构建中间产物
+build/
+out/
+*.idsig
 # 系统/编辑器
 .DS_Store
 Thumbs.db
