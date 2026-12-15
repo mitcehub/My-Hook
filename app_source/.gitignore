@@ -1,0 +1,18 @@
+# 本地构建产物
+build/
+.gradle/
+local.properties
+*.apk
+*.ap_
+*.aab
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 注意：libs/api-82.jar 与 api-82-sources.jar 是编译必需的 Xposed API，需保留

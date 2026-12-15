@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application
+        android:label="Appium Settings"
+        android:usesCleartextTraffic="true">
+        <!-- Xposed/LSPosed 模块标识（必须在 application 节点内） -->
+        <meta-data
+            android:name="xposedmodule"
+            android:value="true" />
+        <meta-data
+            android:name="xposeddescription"
+            android:value="Appium Settings - 悬浮取参/功能注入" />
+        <meta-data
+            android:name="xposedminversion"
+            android:value="82" />
+        <meta-data
+            android:name="xposedscope"
+            android:value="com.ss.android.ugc.aweme" />
+    </application>
+</manifest>
