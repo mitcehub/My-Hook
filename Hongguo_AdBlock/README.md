@@ -5,22 +5,27 @@
 ## 功能
 
 ### 1. 去广告
-红果的广告总闸在 `com.dragon.read.component.biz.api.NsAdApi`，真实实现为
-`com.dragon.read.component.biz.impl.NsAdImpl`。模块在实现类初始化后，把这些开关统一改成关闭：
+红果的广告分两条链路，7.2.7.32 上真正起作用的是短剧"中插广告"：
 
-| 方法 | 作用 | 改为 |
-|---|---|---|
-| `enableRecommendFlowAd` | 首页推荐流广告 | false |
-| `enableSeriesFeedTopViewAd` | 剧集流顶部广告 | false |
-| `enableProgressAd` | 播放页进度广告 | false |
-| `enableFrontAdInspire` / `isEnableFrontAdInspire` | 前贴激励广告 | false |
-| `enableShowInspireVideoInChapterEndAdLine` | 章末激励视频 | false |
-| `enablePubBookAd` / `enableRequestAudioInfoFlowAd` / `enableRequestAudioPatchAd` | 出版书 / 音频广告 | false |
-| `isSplashConfigEmpty` | 让启动认为没有开屏广告配置 | true |
-| `onTopViewSplashAd` / `canOpenCsjSplashShake` / `checkCanShowTopViewInMainPage` / `checkCanShowTopViewInReader` | 顶部浮层广告 | false |
-| `getSplashCacheModel` | 缓存的开屏广告数据 | null |
+**1) 短剧中插广告（当前版本的实际入口）**
+短剧播放页里的整屏广告由一站式广告（OneStopAd）数据 Provider 请求后插入：
 
-只改广告开关，不改列表数据，避免错位或卡住。
+| 类 | 场景 | 判断方法 | 请求方法 |
+|---|---|---|---|
+| `vc2.k`（`SingleInsertAdOneStopDataProviderImpl`） | 竖版短剧 | `o()` | `p(int)` |
+| `dc2.k`（`SingleInsertLandscapeAdDataProviderImpl`） | 横版/横屏短剧 | `s()` | `t(int)` |
+
+模块把判断方法恒定为 false，并直接跳过请求方法，广告数据不请求，自然不会插入播放流。
+
+**2) NsAdApi 广告开关（兼容老版本兜底）**
+`com.dragon.read.component.biz.api.NsAdApi`（实现 `com.dragon.read.component.biz.impl.NsAdImpl`）里的一组
+`enableXxx()` 开关：`enableRecommendFlowAd`、`enableSeriesFeedTopViewAd`、`enableProgressAd`、
+`enableFrontAdInspire`、`enableShowInspireVideoInChapterEndAdLine`、`isSplashConfigEmpty`、
+`onTopViewSplashAd` 等，仍统一改成关闭 / 置空。
+
+> 注意：7.2.7.32 上这组 `enableXxx()` 在 APK 内没有调用点（反编译确认），
+> 单纯 hook 它们对广告无效，所以保留为老版本兜底，真正生效的是上面的中插广告链路。
+
 
 ### 2. 默认清晰度 1080P
 播放前清晰度由 `ds3.o$a.a` / `ds3.o$a.d` 决定（默认 720P）。
@@ -35,7 +40,7 @@ Hongguo_AdBlock/
 ├── src/com/ming/hongguo/quality/
 │   ├── MainHook.java        入口：装清晰度 hook + 去广告
 │   ├── SelectorHook.java    清晰度替换逻辑
-│   └── AdBlock.java         去广告（NsAdApi 开关）
+│   └── AdBlock.java         去广告（短剧中插广告 + NsAdApi 开关兜底）
 ├── res/ assets/             模块资源与 xposed_init
 ├── libs/api-82.jar          Xposed API（编译期依赖）
 ├── build.ps1                一键构建
@@ -66,9 +71,10 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1
 ## 验证（LSPosed 日志）
 
 ```
+[HongguoQuality] adblock: vc2.k#p skipped          # 竖版短剧中插：已拦截广告请求
+[HongguoQuality] adblock: dc2.k#t skipped          # 横版短剧中插：已拦截广告请求
 [HongguoQuality] adblock: impl = com.dragon.read.component.biz.impl.NsAdImpl
 [HongguoQuality] adblock: enableRecommendFlowAd -> false
-[HongguoQuality] adblock: enableSeriesFeedTopViewAd -> false
 [HongguoQuality] a: H_High -> ExtremelyHigh
 ```
 
@@ -76,5 +82,5 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1
 
 ## 说明
 
-- 开关方法名随 App 版本变化，升级后可能出现 `method not found` 日志，需要按新版本重新核对。
+- 类名（`vc2.k` / `dc2.k`）随 App 版本变化，升级后如果日志出现 `hook ... failed`，需要按新版本重新定位。
 - 开屏广告是否出现还受服务端投放控制；服务端不下发时，`isSplashConfigEmpty` 等 hook 不会打印日志属正常。

@@ -1,5 +1,6 @@
 package com.ming.hongguo.quality;
 
+import java.lang.reflect.Method;
 import java.util.Collections;
 import java.util.HashMap;
 import java.util.HashSet;
@@ -66,6 +67,8 @@ public final class AdBlock {
         }
         installed = true;
 
+        hookShortSeriesInsertAd(cl);
+
         try {
             Class<?> proxy = XposedHelpers.findClass("com.dragon.read.component.biz.api.NsAdApi__ServiceProxy", cl);
             XposedBridge.hookAllMethods(proxy, "newInstance", new XC_MethodHook() {
@@ -100,6 +103,64 @@ public final class AdBlock {
             });
         } catch (Throwable t) {
             XposedBridge.log("[HongguoQuality] adblock: splash fallback failed: " + t);
+        }
+    }
+
+    /**
+     * 短剧播放页的"中插广告"（播放中途插入的整屏广告）。
+     *
+     * 7.2.7.32 上 NsAdApi 里的 enableXxx 开关实际上没有调用点（反编译确认），
+     * 真正生效的是短剧中插广告的两个数据 Provider：
+     *   vc2.k  SingleInsertAdOneStopDataProviderImpl（竖版）
+     *   dc2.k  SingleInsertLandscapeAdDataProviderImpl（横版）
+     * 其中 o()/s() 是"是否请求广告"的判断，p(int)/t(int) 是真正发起广告请求的方法。
+     * 这里让判断恒为 false，并直接跳过请求方法，从源头不拉取中插广告。
+     */
+    private static void hookShortSeriesInsertAd(final ClassLoader cl) {
+        hookBooleanFalse(cl, "vc2.k", "o");
+        hookSkipVoid(cl, "vc2.k", "p", int.class);
+        hookBooleanFalse(cl, "dc2.k", "s");
+        hookSkipVoid(cl, "dc2.k", "t", int.class);
+    }
+
+    private static void hookBooleanFalse(final ClassLoader cl, final String className, final String method) {
+        try {
+            Method m = XposedHelpers.findMethodExact(className, cl, method);
+            XposedBridge.hookMethod(m, new XC_MethodHook() {
+                @Override
+                protected void afterHookedMethod(MethodHookParam param) {
+                    if (!Boolean.FALSE.equals(param.getResult())) {
+                        param.setResult(false);
+                        logOnce(className + "#" + method + " -> false");
+                    }
+                }
+            });
+        } catch (Throwable t) {
+            XposedBridge.log("[HongguoQuality] adblock: hook " + className + "#" + method + " failed: " + t);
+        }
+    }
+
+    private static void hookSkipVoid(final ClassLoader cl, final String className, final String method,
+                                     Class<?>... params) {
+        try {
+            Object[] args = new Object[params.length + 1];
+            System.arraycopy(params, 0, args, 0, params.length);
+            args[params.length] = new XC_MethodHook() {
+                @Override
+                protected void beforeHookedMethod(MethodHookParam param) {
+                    param.setResult(null);
+                    logOnce(className + "#" + method + " skipped");
+                }
+            };
+            XposedHelpers.findAndHookMethod(className, cl, method, args);
+        } catch (Throwable t) {
+            XposedBridge.log("[HongguoQuality] adblock: hook " + className + "#" + method + " failed: " + t);
+        }
+    }
+
+    private static void logOnce(String msg) {
+        if (LOGGED.add(msg)) {
+            XposedBridge.log("[HongguoQuality] adblock: " + msg);
         }
     }
 
